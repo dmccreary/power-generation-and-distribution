@@ -788,6 +788,24 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#diagram-sine-wave-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Sine Wave Explorer
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#diagram-rms-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: RMS Explorer
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#worked-example-a-120-volt-sinusoidal-source" class="md-nav__link">
     <span class="md-ellipsis">
       Worked Example: A 120-Volt Sinusoidal Source
@@ -1323,6 +1341,38 @@
           
         
       
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
     
     
     
@@ -1729,6 +1779,24 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#diagram-sine-wave-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Sine Wave Explorer
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#diagram-rms-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: RMS Explorer
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#worked-example-a-120-volt-sinusoidal-source" class="md-nav__link">
     <span class="md-ellipsis">
       Worked Example: A 120-Volt Sinusoidal Source
@@ -2045,65 +2113,29 @@ Before calculating, predict whether the answer should rise or fall. For <span cl
 </div>
 <p>Before using the next activity, note that a <strong>closed circuit</strong> provides a continuous conducting path, while an <strong>open circuit</strong> interrupts that path. The activity uses a source voltage, a resistance, and the resulting current to test Ohm's law. It also reports the charge that crosses a boundary in one second, using <span class="arithmatex">\(Q=It\)</span>.</p>
 <h4 id="diagram-circuit-quantity-explorer">Diagram: Circuit Quantity Explorer<a class="headerlink" href="#diagram-circuit-quantity-explorer" title="Permanent link">&para;</a></h4>
+<iframe src="../../sims/circuit-quantity-explorer/main.html" width="100%" height="587px" scrolling="no"></iframe>
+<p><a href="../../sims/circuit-quantity-explorer/main.html">Run Circuit Quantity Explorer Fullscreen</a></p>
 <details>
 <summary>Circuit Quantity Explorer</summary>
 <p>Type: microsim
 <strong>sim-id:</strong> circuit-quantity-explorer<br/>
 <strong>Library:</strong> p5.js<br/>
-<strong>Status:</strong> Specified<br/>
+<strong>Status:</strong> Built<br/>
 <strong>Template:</strong> https://github.com/dmccreary/automating-instructional-design/tree/main/docs/sims/ohms-law-simulator<br/>
 <strong>Bloom Level:</strong> Apply<br/>
 <strong>Bloom Verb:</strong> calculate<br/>
-<strong>Learning Objective:</strong> The learner will calculate current and one-second charge transfer for a closed or open resistive circuit with all results correct.</p>
+<strong>Learning Objective:</strong> The learner will calculate current and charge transfer for closed and open resistive circuits chosen with the sliders and switch.</p>
 <p><strong>Prerequisites:</strong> electric charge, voltage, current, resistance, closed circuit, open circuit, and Ohm's law, all defined in the preceding sections.</p>
-<p><strong>Evidence of Mastery:</strong> The learner submits current and charge for each of three fixed challenge circuits. A value is correct when it is within ±0.01 of the model value in the stated unit. Mastery is six of six correct values after no more than two attempts per value. Adjusting quantities in exploration mode is not evidence.</p>
+<p><strong>Evidence of Mastery:</strong> In quiz mode the learner submits current and charge for the slider setting they chose. A value is correct when it is within ±0.01 of the model value in the stated unit, with at most two attempts per value. The running score “Quiz: n of 2k correct” covers k quizzes. Mastery is every value correct on the first or second attempt across at least three quizzes that include one open-circuit case. Freely adjusting the sliders is not evidence.</p>
 <p><strong>Misconceptions:</strong> (1) Increasing resistance increases current when voltage is fixed. (2) Current is consumed by the resistor. (3) One ampere is one volt per second. (4) An open circuit has a small normal load current rather than zero current in the ideal model.</p>
-<p><strong>Instructional Rationale:</strong> Apply-level calculation requires the learner to choose and use the relationships rather than merely observe them. Fixed challenges provide assessable evidence, while the unlocked exploration mode makes the direction-of-change checks visible.</p>
-<p><strong>Content:</strong> The ideal circuit contains one adjustable DC source, one resistor, a circuit state that is either Closed or Open, and readouts for voltage <span class="arithmatex">\(V\)</span> in volts, resistance <span class="arithmatex">\(R\)</span> in ohms, current <span class="arithmatex">\(I\)</span> in amperes, and charge <span class="arithmatex">\(Q\)</span> in coulombs crossing a boundary during <span class="arithmatex">\(t=1.00\ \text{s}\)</span>.</p>
-<p>The three challenge circuits appear in fixed order:</p>
+<p><strong>Instructional Rationale:</strong> The sliders and live readout make direction-of-change relationships visible right away, with the substituted numbers shown so the equation steps are explicit. The optional quiz keeps Apply-level calculation: the learner must predict the results before they are revealed, for any values they choose.</p>
+<p><strong>Content:</strong> The ideal circuit contains one adjustable DC source, one resistor, and a switch that is closed or open. A readout shows voltage <span class="arithmatex">\(V\)</span> in volts, resistance <span class="arithmatex">\(R\)</span> in ohms, current <span class="arithmatex">\(I\)</span> in amperes, and charge <span class="arithmatex">\(Q\)</span> in coulombs crossing a boundary during time <span class="arithmatex">\(t\)</span>. The activity labels itself an idealized model.</p>
+<p>Controls are always visible in the control region:</p>
 <table>
 <thead>
 <tr>
-<th>Challenge</th>
-<th>Circuit state</th>
-<th>Given values</th>
-<th>Required values</th>
-<th>Correct results</th>
-<th>Incorrect-answer reason</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>Closed</td>
-<td><span class="arithmatex">\(V=24.0\ \text{V}\)</span>, <span class="arithmatex">\(R=12.0\ \Omega\)</span>, <span class="arithmatex">\(t=1.00\ \text{s}\)</span></td>
-<td><span class="arithmatex">\(I\)</span>, <span class="arithmatex">\(Q\)</span></td>
-<td><span class="arithmatex">\(I=2.00\ \text{A}\)</span>; <span class="arithmatex">\(Q=2.00\ \text{C}\)</span></td>
-<td>Use <span class="arithmatex">\(I=V/R\)</span>, then <span class="arithmatex">\(Q=It\)</span>. Current is charge per second, not voltage per second.</td>
-</tr>
-<tr>
-<td>2</td>
-<td>Closed</td>
-<td><span class="arithmatex">\(V=24.0\ \text{V}\)</span>, <span class="arithmatex">\(R=8.00\ \Omega\)</span>, <span class="arithmatex">\(t=1.00\ \text{s}\)</span></td>
-<td><span class="arithmatex">\(I\)</span>, <span class="arithmatex">\(Q\)</span></td>
-<td><span class="arithmatex">\(I=3.00\ \text{A}\)</span>; <span class="arithmatex">\(Q=3.00\ \text{C}\)</span></td>
-<td>Use <span class="arithmatex">\(I=V/R\)</span>, then <span class="arithmatex">\(Q=It\)</span>. The resistor has the same current entering and leaving in steady state.</td>
-</tr>
-<tr>
-<td>3</td>
-<td>Open</td>
-<td><span class="arithmatex">\(V=24.0\ \text{V}\)</span>, <span class="arithmatex">\(R=12.0\ \Omega\)</span>, <span class="arithmatex">\(t=1.00\ \text{s}\)</span></td>
-<td><span class="arithmatex">\(I\)</span>, <span class="arithmatex">\(Q\)</span></td>
-<td><span class="arithmatex">\(I=0.00\ \text{A}\)</span>; <span class="arithmatex">\(Q=0.00\ \text{C}\)</span></td>
-<td>The ideal open circuit interrupts the path, so no charge crosses the boundary.</td>
-</tr>
-</tbody>
-</table>
-<p>After the challenges, exploration mode includes these adjustable quantities:</p>
-<table>
-<thead>
-<tr>
-<th>Quantity</th>
+<th>Control</th>
+<th>Type</th>
 <th style="text-align: right;">Minimum</th>
 <th style="text-align: right;">Maximum</th>
 <th style="text-align: right;">Step</th>
@@ -2114,6 +2146,7 @@ Before calculating, predict whether the answer should rise or fall. For <span cl
 <tbody>
 <tr>
 <td>Source voltage <span class="arithmatex">\(V\)</span></td>
+<td>p5.js slider</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">48</td>
 <td style="text-align: right;">1</td>
@@ -2122,6 +2155,7 @@ Before calculating, predict whether the answer should rise or fall. For <span cl
 </tr>
 <tr>
 <td>Resistance <span class="arithmatex">\(R\)</span></td>
+<td>p5.js slider</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">24</td>
 <td style="text-align: right;">1</td>
@@ -2130,26 +2164,46 @@ Before calculating, predict whether the answer should rise or fall. For <span cl
 </tr>
 <tr>
 <td>Observation time <span class="arithmatex">\(t\)</span></td>
+<td>p5.js slider</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">10</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">1</td>
 <td>s</td>
 </tr>
+<tr>
+<td>Switch closed</td>
+<td>p5.js checkbox</td>
+<td style="text-align: right;">Cleared (open)</td>
+<td style="text-align: right;">Checked (closed)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">Checked</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Quiz me on these values</td>
+<td>p5.js button</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
-<p>Circuit state has the values Closed and Open, with Closed as the default. The activity labels its circuit as an idealized model.</p>
-<p><strong>Provenance:</strong> Definitions and equations come from this chapter's sections “Electric Charge and Electricity,” “Current: Charge Flow Rate,” and “Resistance and Ohm's Law.” Challenge values are the chapter's worked values or values derived exactly from the Rules. Exploration values are illustrative and must be labeled “idealized model.” The template is the linked Ohm's Law Circuit Simulator.</p>
-<p><strong>Rules:</strong> For Closed, <span class="arithmatex">\(I=V/R\)</span> and <span class="arithmatex">\(Q=It\)</span>. For Open, <span class="arithmatex">\(I=0\)</span> and <span class="arithmatex">\(Q=0\)</span>, regardless of the displayed source voltage and resistor value. <span class="arithmatex">\(R\)</span> never reaches zero, so division by zero cannot occur. Calculated current is displayed to 0.01 A and charge to 0.01 C. Challenge correctness tolerance is ±0.01 in the stated unit.</p>
+<p>Quiz mode adds two numeric inputs (current in A, charge in C) and a Check button, and temporarily locks the sliders and checkbox. A Back to exploring button appears after a quiz is resolved.</p>
+<p><strong>Provenance:</strong> Definitions and equations come from this chapter's sections “Electric Charge and Electricity,” “Current: Charge Flow Rate,” and “Resistance and Ohm's Law.” The default 24 V, 12 <span class="arithmatex">\(\Omega\)</span>, 1 s setting reproduces the chapter's worked value of 2.00 A. Other slider values are illustrative and are labeled “idealized model.” The template is the linked Ohm's Law Circuit Simulator.</p>
+<p><strong>Rules:</strong> For Closed, <span class="arithmatex">\(I=V/R\)</span> and <span class="arithmatex">\(Q=It\)</span>. For Open, <span class="arithmatex">\(I=0\)</span> and <span class="arithmatex">\(Q=0\)</span>, regardless of the displayed source voltage and resistor value. <span class="arithmatex">\(R\)</span> never reaches zero, so division by zero cannot occur. Calculated current is displayed to 0.01 A and charge to 0.01 C. Quiz correctness tolerance is ±0.01 in the stated unit.</p>
 <p><strong>Learner Activity:</strong></p>
 <ol>
-<li>The learner predicts and submits the missing values for challenge 1 before any result is revealed.</li>
-<li>The activity checks each value and either advances after a correct answer or preserves the same challenge for a second attempt.</li>
-<li>The learner completes challenges 2 and 3 in the same manner, noticing that an open path makes both current and transferred charge zero.</li>
-<li>Exploration mode unlocks. The learner changes one quantity at a time and observes how all calculated readouts change. Changing any quantity hides the previous explanatory message and recalculates the model.</li>
+<li>The learner drags the voltage, resistance, and time sliders and watches the circuit, the substituted equations, and the results update immediately.</li>
+<li>The learner clears the Switch closed checkbox and sees that current and charge become zero.</li>
+<li>The learner presses Quiz me on these values. Results are hidden and the sliders lock.</li>
+<li>The learner enters current and charge and presses Check. Each value is scored separately; a correct value is accepted, and a first miss allows one more attempt.</li>
+<li>After both values are resolved, the results are revealed. The learner presses Back to exploring, or moves a slider, to continue.</li>
 </ol>
-<p><strong>Feedback:</strong> Three challenges in fixed order, two required answers per challenge, and two attempts per answer. Correct feedback is “Correct: <equation substitution> = <value and unit>.” Incorrect feedback is the challenge's Incorrect-answer reason. After the second incorrect attempt, the correct substitution and result are revealed and that answer counts as missed. A score “Correct values: n of 6” is shown.</p>
-<p><strong>Starting State:</strong> Challenge 1 is shown as a closed ideal circuit with <span class="arithmatex">\(V=24.0\ \text{V}\)</span>, <span class="arithmatex">\(R=12.0\ \Omega\)</span>, and the question “What current flows, and how much charge crosses the boundary in 1.00 second?” Results are hidden.</p>
+<p><strong>Feedback:</strong> In exploration, the message line reminds the learner that an open circuit forces <span class="arithmatex">\(I=0\)</span> and <span class="arithmatex">\(Q=0\)</span>. In quiz mode, correct feedback is “Correct: I = <value> A” or “Correct: Q = <value> C.” A first incorrect answer reports that the value needs another try. After the second incorrect attempt, the correct value is shown and the answer counts as missed.</p>
+<p><strong>Starting State:</strong> The circuit is closed with <span class="arithmatex">\(V=24\ \text{V}\)</span>, <span class="arithmatex">\(R=12\ \Omega\)</span>, and <span class="arithmatex">\(t=1\ \text{s}\)</span>, the readout shows <span class="arithmatex">\(I=2.00\ \text{A}\)</span> and <span class="arithmatex">\(Q=2.00\ \text{C}\)</span>, and the message line reads “Drag the sliders. Current and charge update immediately.”</p>
 <p><strong>Chapter Anchors:</strong> The chapter calculates <span class="arithmatex">\(24.0\ \text{V}/12.0\ \Omega=2.00\ \text{A}\)</span>, defines <span class="arithmatex">\(1\ \text{A}=1\ \text{C/s}\)</span>, and states that a complete path is required for sustained current.</p>
 </details>
 <h2 id="electric-power-and-the-watt">Electric Power and the Watt<a class="headerlink" href="#electric-power-and-the-watt" title="Permanent link">&para;</a></h2>
@@ -2223,75 +2277,107 @@ Want a quick error check? Multiplying kW by hours must produce kWh, while multip
 </div>
 <p>The next activity connects the rate quantity, power, to the accumulated quantity, energy. All assessment loads are ideal resistive cases, so <span class="arithmatex">\(P=VI\)</span> applies directly without a power-factor correction.</p>
 <h4 id="diagram-electrical-power-and-energy-calculator">Diagram: Electrical Power and Energy Calculator<a class="headerlink" href="#diagram-electrical-power-and-energy-calculator" title="Permanent link">&para;</a></h4>
+<iframe src="../../sims/electrical-power-energy-calculator/main.html" width="100%" height="602px" scrolling="no"></iframe>
+<p><a href="../../sims/electrical-power-energy-calculator/main.html">Run Electrical Power and Energy Calculator Fullscreen</a></p>
 <details>
 <summary>Electrical Power and Energy Calculator</summary>
 <p>Type: microsim
 <strong>sim-id:</strong> electrical-power-energy-calculator<br/>
 <strong>Library:</strong> p5.js<br/>
-<strong>Status:</strong> Specified<br/>
+<strong>Status:</strong> Built<br/>
 <strong>Template:</strong> https://github.com/dmccreary/circuits/tree/main/docs/sims/power-triangle<br/>
 <strong>Bloom Level:</strong> Apply<br/>
 <strong>Bloom Verb:</strong> calculate<br/>
-<strong>Learning Objective:</strong> The learner will calculate electric power in watts or kilowatts and electrical energy in kilowatt-hours for three ideal resistive operating cases with all results correct.</p>
+<strong>Learning Objective:</strong> The learner will calculate electric power in watts and electrical energy in kilowatt-hours for ideal resistive operating cases chosen with the sliders, and explain that time changes energy but not power.</p>
 <p><strong>Prerequisites:</strong> voltage, current, electric power, watt, electrical energy, kilowatt, kilowatt-hour, and operating time, all defined in the preceding sections.</p>
-<p><strong>Evidence of Mastery:</strong> The learner submits power and energy for each of three fixed cases. Power is correct within ±0.01 W or ±0.01 kW as labeled, and energy is correct within ±0.01 kWh. Mastery is six of six values correct within two attempts each. Parameter exploration is not evidence.</p>
+<p><strong>Evidence of Mastery:</strong> In quiz mode the learner submits power in watts and energy in kilowatt-hours for the slider setting they chose. Power is correct within ±0.01 W and energy within ±0.01 kWh, with at most two attempts per value. The running score “Quiz: n of 2k correct” covers k quizzes. Mastery is every value correct within two attempts across at least three quizzes, including one that uses a different time with the same voltage and current. Freely adjusting the sliders is not evidence.</p>
 <p><strong>Misconceptions:</strong> (1) Kilowatt and kilowatt-hour are interchangeable. (2) Energy is found by dividing power by time. (3) Voltage alone determines load energy. (4) A larger operating time changes the instantaneous power of an unchanged resistive load.</p>
-<p><strong>Instructional Rationale:</strong> Apply-level calculation requires two linked operations: use voltage and current to find a rate, then multiply that rate by time to find accumulated energy. Fixed cases with unit-sensitive feedback make the distinction assessable.</p>
-<p><strong>Content:</strong> Each ideal resistive case shows voltage, current, and operating time. The learner supplies power and energy with the requested units.</p>
+<p><strong>Instructional Rationale:</strong> The sliders, flow diagram, and paired bars let the learner see the two linked operations at once: voltage and current set a rate, and that rate multiplied by time gives accumulated energy. The Double the time button and the change note make the power-versus-energy distinction concrete. The optional quiz keeps Apply-level calculation by requiring a prediction first.</p>
+<p><strong>Content:</strong> Each ideal resistive load shows voltage, current, and operating time. A flow diagram reads <span class="arithmatex">\(V\times I \rightarrow P \rightarrow E\)</span> with live values, showing power in W and kW and energy in kWh and MJ. Two bars compare power rate (full bar 10 kW) with energy used (full bar 40 kWh); values beyond a full bar are clamped and still labeled numerically. A note under the bars states which quantity changed after the learner moves a slider.</p>
+<p>Controls are always visible in the control region:</p>
 <table>
 <thead>
 <tr>
-<th>Case</th>
-<th style="text-align: right;">Voltage</th>
-<th style="text-align: right;">Current</th>
-<th style="text-align: right;">Time</th>
-<th style="text-align: right;">Correct power</th>
-<th style="text-align: right;">Correct energy</th>
-<th>Incorrect-answer reason</th>
+<th>Control</th>
+<th>Type</th>
+<th style="text-align: right;">Minimum</th>
+<th style="text-align: right;">Maximum</th>
+<th style="text-align: right;">Step</th>
+<th style="text-align: right;">Default</th>
+<th>Unit</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1</td>
-<td style="text-align: right;">24.0 V</td>
-<td style="text-align: right;">2.00 A</td>
-<td style="text-align: right;">5.00 h</td>
-<td style="text-align: right;">48.0 W</td>
-<td style="text-align: right;">0.240 kWh</td>
-<td><span class="arithmatex">\(P=VI\)</span>; convert 48.0 W to 0.0480 kW before multiplying by hours.</td>
+<td>Voltage <span class="arithmatex">\(V\)</span></td>
+<td>p5.js slider</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">480</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">120</td>
+<td>V</td>
 </tr>
 <tr>
-<td>2</td>
-<td style="text-align: right;">120 V</td>
-<td style="text-align: right;">10.0 A</td>
-<td style="text-align: right;">2.50 h</td>
-<td style="text-align: right;">1.20 kW</td>
-<td style="text-align: right;">3.00 kWh</td>
-<td>Power is a rate; energy equals 1.20 kW multiplied by 2.50 h.</td>
+<td>Current <span class="arithmatex">\(I\)</span></td>
+<td>p5.js slider</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">10</td>
+<td>A</td>
 </tr>
 <tr>
-<td>3</td>
-<td style="text-align: right;">480 V</td>
-<td style="text-align: right;">20.0 A</td>
-<td style="text-align: right;">3.00 h</td>
-<td style="text-align: right;">9.60 kW</td>
-<td style="text-align: right;">28.8 kWh</td>
-<td>Kilowatts describe the operating rate, while kilowatt-hours accumulate that rate over time.</td>
+<td>Operating time <span class="arithmatex">\(t\)</span></td>
+<td>p5.js slider</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">8.0</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">2.5</td>
+<td>h</td>
+</tr>
+<tr>
+<td>Example loads</td>
+<td>p5.js select</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">“Example loads…”</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Double the time</td>
+<td>p5.js button</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Quiz me</td>
+<td>p5.js button</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
-<p>Exploration uses voltage from 12 to 480 V in 12 V steps with default 120 V, current from 1 to 40 A in 1 A steps with default 10 A, and time from 0.5 to 8.0 h in 0.5 h steps with default 2.5 h. Readouts include W, kW, kWh, and MJ. The activity labels all cases “ideal resistive load.”</p>
-<p><strong>Provenance:</strong> Definitions, conversion <span class="arithmatex">\(1\ \text{kWh}=3.6\ \text{MJ}\)</span>, and cases 1 and 3 come from this chapter's worked examples. Case 2 and the exploration ranges are illustrative. The template is the linked Power Triangle Visualization, used only as a starting point for formula interaction.</p>
-<p><strong>Rules:</strong> <span class="arithmatex">\(P=VI\)</span>; <span class="arithmatex">\(P_{\text{kW}}=P_{\text{W}}/1000\)</span>; <span class="arithmatex">\(E_{\text{kWh}}=P_{\text{kW}}t_{\text{h}}\)</span>; <span class="arithmatex">\(E_{\text{MJ}}=3.6E_{\text{kWh}}\)</span>. Inputs are positive, so no zero-energy edge case occurs. Changing time with voltage and current fixed changes energy but not power. Assessment tolerances are ±0.01 in the displayed power unit and ±0.01 kWh.</p>
+<p>The Example loads menu offers 24 V, 2 A, 5 h (small DC load); 120 V, 10 A, 2.5 h (heater); and 480 V, 20 A, 3 h (industrial load). Double the time doubles the time slider up to the 8.0 h limit. Quiz mode adds two numeric inputs (power in W, energy in kWh) and a Check button, and temporarily locks all other controls. A Back to exploring button appears after a quiz is resolved. The activity labels all cases “ideal resistive load.”</p>
+<p><strong>Provenance:</strong> Definitions, conversion <span class="arithmatex">\(1\ \text{kWh}=3.6\ \text{MJ}\)</span>, and the 24 V and 480 V example loads come from this chapter's worked examples. The 120 V load and the slider ranges are illustrative. The template is the linked Power Triangle Visualization, used only as a starting point for formula interaction.</p>
+<p><strong>Rules:</strong> <span class="arithmatex">\(P=VI\)</span>; <span class="arithmatex">\(P_{\text{kW}}=P_{\text{W}}/1000\)</span>; <span class="arithmatex">\(E_{\text{kWh}}=P_{\text{kW}}t_{\text{h}}\)</span>; <span class="arithmatex">\(E_{\text{MJ}}=3.6E_{\text{kWh}}\)</span>. Slider values are positive, so no zero-energy edge case occurs. Changing time with voltage and current fixed changes energy but not power. Quiz tolerances are ±0.01 W and ±0.01 kWh.</p>
 <p><strong>Learner Activity:</strong></p>
 <ol>
-<li>The learner calculates and submits power for case 1; after it is checked, the learner submits energy.</li>
-<li>The learner repeats the same sequence for cases 2 and 3, selecting units before entering each value.</li>
-<li>After all cases, the activity asks the learner to predict whether doubling time changes power, energy, both, or neither; the result is revealed only after the prediction.</li>
-<li>Exploration mode unlocks. Changing voltage or current updates power and energy, while changing time updates energy but leaves power unchanged. Any input change hides the previous explanatory message.</li>
+<li>The learner drags the sliders, or picks an example load, and watches the flow diagram and bars update immediately.</li>
+<li>The learner presses Double the time and observes that power is unchanged while energy doubles; the change note states this.</li>
+<li>The learner changes voltage or current and observes that power and energy both change.</li>
+<li>The learner presses Quiz me. Results are hidden and the controls lock.</li>
+<li>The learner enters power in watts and energy in kilowatt-hours and presses Check. Each value is scored separately with up to two attempts.</li>
+<li>After both values are resolved, results are revealed. The learner presses Back to exploring, or moves a slider, to continue.</li>
 </ol>
-<p><strong>Feedback:</strong> Three cases in fixed order, two numeric answers per case, and two attempts per answer. Correct feedback shows the equation substitution and unit conversion. Incorrect feedback uses the case's Incorrect-answer reason. After the second incorrect attempt, the correct substitution is revealed and the answer counts as missed. The doubling-time question has one attempt; correct feedback is “Correct: time changes accumulated energy, not the unchanged operating rate,” and incorrect feedback repeats that distinction. A score “Calculated values correct: n of 6” is shown.</p>
-<p><strong>Starting State:</strong> Case 1 displays 24.0 V, 2.00 A, and 5.00 h with empty fields for power in watts and energy in kilowatt-hours. The prompt asks, “What is the operating rate, and how much energy accumulates?”</p>
+<p><strong>Feedback:</strong> In exploration, the change note names which quantity changed: “You changed time: energy changed, but the power rate did not,” or “You changed V or I: the power rate changed, so energy changed too.” In quiz mode, correct feedback is “Correct: P = <value> W” or “Correct: E = <value> kWh.” A first incorrect answer includes a hint (“Multiply volts by amperes” for power; “Convert watts to kilowatts, then multiply by hours” for energy). After the second incorrect attempt, the correct value is shown and the answer counts as missed.</p>
+<p><strong>Starting State:</strong> The load is 120 V, 10 A, and 2.5 h, showing 1200 W (1.200 kW), 3.000 kWh (10.800 MJ), and the message “Drag the sliders. Power and energy update immediately.”</p>
 <p><strong>Chapter Anchors:</strong> The chapter calculates 48.0 W for 24.0 V and 2.00 A; calculates 9.60 kW and 28.8 kWh for 480 V, 20.0 A, and 3.00 h; and states that 1 kWh equals 3.6 MJ.</p>
 </details>
 <h2 id="the-electric-power-system">The Electric Power System<a class="headerlink" href="#the-electric-power-system" title="Permanent link">&para;</a></h2>
@@ -2342,11 +2428,13 @@ Notice the shift in scale: circuit equations track local voltage, current, power
 </div>
 <p>Before using the path activity, a <strong>substation</strong> is a facility that switches circuits and changes voltage levels, and a <strong>feeder</strong> is a distribution circuit that carries power from a substation toward groups of customers. The activity uses those terms to connect the four system stages.</p>
 <h4 id="diagram-power-system-path-explorer">Diagram: Power System Path Explorer<a class="headerlink" href="#diagram-power-system-path-explorer" title="Permanent link">&para;</a></h4>
+<iframe src="../../sims/power-system-path-explorer/main.html" width="100%" height="677px" scrolling="no"></iframe>
+<p><a href="../../sims/power-system-path-explorer/main.html">Run Power System Path Explorer Fullscreen</a></p>
 <details>
 <summary>Power System Path Explorer</summary>
 <p>Type: workflow
 <strong>sim-id:</strong> power-system-path-explorer<br/>
-<strong>Library:</strong> Mermaid<br/>
+<strong>Library:</strong> p5.js<br/>
 <strong>Status:</strong> Specified<br/>
 <strong>Bloom Level:</strong> Understand<br/>
 <strong>Bloom Verb:</strong> summarize<br/>
@@ -2469,6 +2557,8 @@ B = \frac{(4\pi\times10^{-7}\ \text{T·m/A})(5.00\ \text{A})}{2\pi(0.0100\ \text
 <p>Magnetic fields are the bridge between circuits and electromechanical power equipment. Motors use current and magnetic fields to produce force and torque. Generators use motion through magnetic fields to induce voltage. Transformers use time-varying magnetic flux to transfer energy between windings. Later chapters will refine these mechanisms, but their common foundation is that electricity and magnetism are coupled aspects of electromagnetism.</p>
 <p>The next activity uses <strong>into the page</strong> and <strong>out of the page</strong> to describe current perpendicular to the screen. The learner predicts clockwise or counterclockwise field circulation before the answer is shown.</p>
 <h4 id="diagram-current-and-magnetic-field-explorer">Diagram: Current and Magnetic Field Explorer<a class="headerlink" href="#diagram-current-and-magnetic-field-explorer" title="Permanent link">&para;</a></h4>
+<iframe src="../../sims/current-magnetic-field-explorer/main.html" width="100%" height="617px" scrolling="no"></iframe>
+<p><a href="../../sims/current-magnetic-field-explorer/main.html">Run Current and Magnetic Field Explorer Fullscreen</a></p>
 <details>
 <summary>Current and Magnetic Field Explorer</summary>
 <p>Type: microsim
@@ -2591,7 +2681,12 @@ I = \frac{12\ \text{V}}{6\ \Omega} = 2\ \text{A}
 </tbody>
 </table>
 <h2 id="sine-waves-frequency-peak-and-rms">Sine Waves, Frequency, Peak, and RMS<a class="headerlink" href="#sine-waves-frequency-peak-and-rms" title="Permanent link">&para;</a></h2>
-<p>The most important ideal AC waveform is the <strong>sine wave</strong>. A sinusoidal voltage can be written as</p>
+<p>The most important ideal AC waveform is the <strong>sine wave</strong>.</p>
+<h4 id="diagram-sine-wave-explorer">Diagram: Sine Wave Explorer<a class="headerlink" href="#diagram-sine-wave-explorer" title="Permanent link">&para;</a></h4>
+<p>Adjust the sliders to see how amplitude, frequency, and phase change the shape of a sine wave before working the example below.</p>
+<iframe src="https://dmccreary.github.io/learning-python/sims/sine-wave-explorer/main.html" width="100%" height="492px" scrolling="no"></iframe>
+<p><a href="https://dmccreary.github.io/learning-python/sims/sine-wave-explorer/main.html">Run Sine Wave Explorer Fullscreen</a></p>
+<p>A sinusoidal voltage can be written as</p>
 <div class="arithmatex">\[
 v(t)=V_{\text{peak}}\sin(2\pi ft+\phi)
 \]</div>
@@ -2617,6 +2712,10 @@ V_{\text{RMS}}=\frac{V_{\text{peak}}}{\sqrt{2}}
 V_{\text{peak}}=\sqrt{2}V_{\text{RMS}}
 \]</div>
 <p>RMS is not the simple arithmetic average of a symmetric sine wave; that average over a complete cycle is zero. Squaring prevents positive and negative halves from canceling, averaging captures the waveform's overall squared magnitude, and taking the square root returns the original unit.</p>
+<h4 id="diagram-rms-explorer">Diagram: RMS Explorer<a class="headerlink" href="#diagram-rms-explorer" title="Permanent link">&para;</a></h4>
+<p>Change the amplitude, frequency, and phase of a sine wave, then shade the area under the squared wave. Only amplitude changes the RMS value.</p>
+<iframe src="https://dmccreary.github.io/power-generation-and-distribution/sims/rms-explorer/main.html" width="100%" height="642px" scrolling="no"></iframe>
+<p><a href="https://dmccreary.github.io/power-generation-and-distribution/sims/rms-explorer/main.html">Run RMS Explorer Fullscreen</a></p>
 <h3 id="worked-example-a-120-volt-sinusoidal-source">Worked Example: A 120-Volt Sinusoidal Source<a class="headerlink" href="#worked-example-a-120-volt-sinusoidal-source" title="Permanent link">&para;</a></h3>
 <p>For an ideal <span class="arithmatex">\(120\ \text{V RMS}\)</span>, <span class="arithmatex">\(60\ \text{Hz}\)</span> sine wave, the peak voltage is</p>
 <div class="arithmatex">\[
@@ -2634,6 +2733,8 @@ If peak, RMS, period, and instantaneous value feel crowded together, that is nor
 </div>
 <p>Before using the activity, distinguish <strong>instantaneous value</strong>, the value at one specified time, from <strong>RMS value</strong>, a calculation over a complete cycle. The activity uses ideal sine waves and a constant DC comparison. It assesses period and RMS calculations before revealing the plotted result.</p>
 <h4 id="diagram-ac-waveform-measurement-explorer">Diagram: AC Waveform Measurement Explorer<a class="headerlink" href="#diagram-ac-waveform-measurement-explorer" title="Permanent link">&para;</a></h4>
+<iframe src="../../sims/ac-waveform-measurement-explorer/main.html" width="100%" height="652px" scrolling="no"></iframe>
+<p><a href="../../sims/ac-waveform-measurement-explorer/main.html">Run AC Waveform Measurement Explorer Fullscreen</a></p>
 <details>
 <summary>AC Waveform Measurement Explorer</summary>
 <p>Type: microsim

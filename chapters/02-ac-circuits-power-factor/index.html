@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="An interactive intelligent textbook that follows electric power from generation through transmission and distribution to the building service entrance, written for electrical designers.">
+        <meta name="description" content="Impedance, phase angle, resistive and reactive loads, the AC power triangle, and leading or lagging power factor.">
       
       
         <meta name="author" content="Polly Friendshuh with assistance from Dan McCreary">
@@ -26,7 +26,7 @@
     
     
       
-        <title>2. AC Circuits and Power Factor - Power Generation and Distribution</title>
+        <title>AC Circuits and Power Factor - Power Generation and Distribution</title>
       
     
     
@@ -117,7 +117,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              2. AC Circuits and Power Factor
+              AC Circuits and Power Factor
             
           </span>
         </div>
@@ -523,6 +523,210 @@
   <a href="#prerequisites" class="md-nav__link">
     <span class="md-ellipsis">
       Prerequisites
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ac-timing-and-phase-angle" class="md-nav__link">
+    <span class="md-ellipsis">
+      AC Timing and Phase Angle
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resistance-inductance-and-capacitance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Resistance, Inductance, and Capacitance
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Resistance, Inductance, and Capacitance">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-pure-resistive-load" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Pure Resistive Load
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reactance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Reactance
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#impedance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Impedance
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Impedance">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-series-rlc-impedance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Series RLC Impedance
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Worked Example: Series RLC Impedance">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-ac-impedance-and-phase-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: AC Impedance and Phase Explorer
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#three-forms-of-ac-power" class="md-nav__link">
+    <span class="md-ellipsis">
+      Three Forms of AC Power
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Three Forms of AC Power">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-real-power" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Real Power
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-power-triangle" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Power Triangle
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Power Triangle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-reading-a-power-triangle" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Reading a Power Triangle
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#power-factor" class="md-nav__link">
+    <span class="md-ellipsis">
+      Power Factor
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Power Factor">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-ac-power-triangle-and-power-factor-calculator" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: AC Power Triangle and Power Factor Calculator
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-power-factor-matters-to-designers" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Power Factor Matters to Designers
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Why Power Factor Matters to Designers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-current-at-two-power-factors" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Current at Two Power Factors
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integrated-ac-circuit-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      Integrated AC Circuit Example
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      Key Takeaways
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#review-problems" class="md-nav__link">
+    <span class="md-ellipsis">
+      Review Problems
     </span>
   </a>
   
@@ -996,6 +1200,38 @@
           
         
       
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
     
     
     
@@ -1121,6 +1357,210 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#ac-timing-and-phase-angle" class="md-nav__link">
+    <span class="md-ellipsis">
+      AC Timing and Phase Angle
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resistance-inductance-and-capacitance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Resistance, Inductance, and Capacitance
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Resistance, Inductance, and Capacitance">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-pure-resistive-load" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Pure Resistive Load
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reactance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Reactance
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#impedance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Impedance
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Impedance">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-series-rlc-impedance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Series RLC Impedance
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Worked Example: Series RLC Impedance">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-ac-impedance-and-phase-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: AC Impedance and Phase Explorer
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#three-forms-of-ac-power" class="md-nav__link">
+    <span class="md-ellipsis">
+      Three Forms of AC Power
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Three Forms of AC Power">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-real-power" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Real Power
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-power-triangle" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Power Triangle
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Power Triangle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-reading-a-power-triangle" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Reading a Power Triangle
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#power-factor" class="md-nav__link">
+    <span class="md-ellipsis">
+      Power Factor
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Power Factor">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-ac-power-triangle-and-power-factor-calculator" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: AC Power Triangle and Power Factor Calculator
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-power-factor-matters-to-designers" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Power Factor Matters to Designers
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Why Power Factor Matters to Designers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-current-at-two-power-factors" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Current at Two Power Factors
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integrated-ac-circuit-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      Integrated AC Circuit Example
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      Key Takeaways
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#review-problems" class="md-nav__link">
+    <span class="md-ellipsis">
+      Review Problems
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1225,13 +1665,551 @@
 <li><a href="../01-electrical-foundations/">Chapter 1: Electrical Foundations</a></li>
 </ul>
 <hr />
-<p>TODO: Generate Chapter Content</p>
+<div class="admonition mascot-welcome">
+<p class="admonition-title">From Waveforms to Equipment Ratings</p>
+<p><img alt="Relay waving welcome" class="mascot-admonition-img" src="../../img/mascot/welcome.png" />
+AC power calculations explain why two loads drawing the same current can perform different amounts of useful work—and why that difference matters to conductors, transformers, and utility service. By the end, you will be able to read that behavior from impedance and the power triangle; let's follow the flow!</p>
+</div>
+<p>Chapter 1 treated an ideal resistive load with voltage and current aligned. Real AC systems also contain motors, transformers, cables, capacitors, and electronic equipment that store energy temporarily in magnetic or electric fields. That storage shifts the timing of current relative to voltage and changes the current required to deliver a given amount of useful power.</p>
+<p>The key progression is</p>
+<ol>
+<li>identify how a load stores or dissipates energy,</li>
+<li>express its opposition to AC as impedance,</li>
+<li>determine the phase angle between voltage and current, and</li>
+<li>translate that angle into real power, reactive power, apparent power, and power factor.</li>
+</ol>
+<h2 id="ac-timing-and-phase-angle">AC Timing and Phase Angle<a class="headerlink" href="#ac-timing-and-phase-angle" title="Permanent link">&para;</a></h2>
+<p>Two sinusoidal quantities can have the same frequency but reach corresponding points at different times. <strong>Phase angle</strong>, written <span class="arithmatex">\(\phi\)</span>, measures that displacement. One complete cycle is <span class="arithmatex">\(360^\circ\)</span> or <span class="arithmatex">\(2\pi\)</span> radians. A quarter-cycle displacement is <span class="arithmatex">\(90^\circ\)</span>, and a half-cycle displacement is <span class="arithmatex">\(180^\circ\)</span>.</p>
+<p>Using voltage as the reference, write</p>
+<div class="arithmatex">\[
+v(t)=V_{\text{peak}}\sin(\omega t)
+\]</div>
+<div class="arithmatex">\[
+i(t)=I_{\text{peak}}\sin(\omega t-\phi)
+\]</div>
+<p>where <span class="arithmatex">\(\omega=2\pi f\)</span> is angular frequency in radians per second. A positive <span class="arithmatex">\(\phi\)</span> in this convention means current reaches corresponding points later than voltage, so current <strong>lags</strong> voltage. A negative <span class="arithmatex">\(\phi\)</span> means current reaches them earlier, so current <strong>leads</strong> voltage.</p>
+<p>At <span class="arithmatex">\(60\ \text{Hz}\)</span>, one cycle takes <span class="arithmatex">\(16.67\ \text{ms}\)</span>. A <span class="arithmatex">\(30^\circ\)</span> displacement is one-twelfth of a cycle, so its time displacement is</p>
+<div class="arithmatex">\[
+\Delta t=\frac{30^\circ}{360^\circ}(16.67\ \text{ms})=1.389\ \text{ms}
+\]</div>
+<p>This timing interpretation makes phase concrete: an angle describes a fraction of a repeating cycle, not a separate kind of voltage or current.</p>
+<div class="admonition mascot-thinking">
+<p class="admonition-title">Phase Is Timing</p>
+<p><img alt="Relay thinking about AC timing" class="mascot-admonition-img" src="../../img/mascot/thinking.png" />
+A phasor angle is a compact way to record timing between sinusoids of the same frequency. When the signs become confusing, return to the waveforms and ask which one reaches its peak first.</p>
+</div>
+<h2 id="resistance-inductance-and-capacitance">Resistance, Inductance, and Capacitance<a class="headerlink" href="#resistance-inductance-and-capacitance" title="Permanent link">&para;</a></h2>
+<p>A <strong>resistive load</strong> converts electrical energy into heat, light, mechanical output, or another nonrecoverable form in the ideal circuit model. For a pure resistor, voltage and current are in phase: <span class="arithmatex">\(\phi=0^\circ\)</span>. Its opposition is resistance <span class="arithmatex">\(R\)</span>, measured in ohms, and its current is <span class="arithmatex">\(I=V/R\)</span> when RMS values are used consistently.</p>
+<h3 id="worked-example-pure-resistive-load">Worked Example: Pure Resistive Load<a class="headerlink" href="#worked-example-pure-resistive-load" title="Permanent link">&para;</a></h3>
+<p>An ideal <span class="arithmatex">\(120\ \text{V RMS}\)</span> heater has <span class="arithmatex">\(R=24.0\ \Omega\)</span>. Its current is</p>
+<div class="arithmatex">\[
+I=\frac{120\ \text{V}}{24.0\ \Omega}=5.00\ \text{A}
+\]</div>
+<p>Voltage and current cross zero and reach their peaks together. The heater's power factor is 1.00, so all of its apparent power becomes real power in the ideal model.</p>
+<p><strong>Inductance</strong> is the property by which a changing current establishes a changing magnetic field and induces a voltage that opposes the change in current. Its symbol is <span class="arithmatex">\(L\)</span>, and its unit is the henry (H). An ideal inductor stores energy in its magnetic field and later returns that energy to the circuit:</p>
+<div class="arithmatex">\[
+E_L=\frac{1}{2}LI^2
+\]</div>
+<p>An <strong>inductive load</strong> has net inductive behavior. Motors and transformers require magnetic fields, so they commonly draw inductive current. For a pure inductor, current lags voltage by <span class="arithmatex">\(90^\circ\)</span>. Real inductive equipment also has winding resistance and useful real-power demand, so its lag is normally less than <span class="arithmatex">\(90^\circ\)</span>.</p>
+<p><strong>Capacitance</strong> is the property by which separated charge stores energy in an electric field. Its symbol is <span class="arithmatex">\(C\)</span>, and its unit is the farad (F). An ideal capacitor stores</p>
+<div class="arithmatex">\[
+E_C=\frac{1}{2}CV^2
+\]</div>
+<p>A <strong>capacitive load</strong> has net capacitive behavior. For a pure capacitor, current leads voltage by <span class="arithmatex">\(90^\circ\)</span>. Capacitor banks intentionally provide capacitive behavior that can offset part of an inductive load's reactive demand. Cables and electronic input filters also contribute capacitance.</p>
+<p>The following table reinforces the energy and phase behavior just described.</p>
+<table>
+<thead>
+<tr>
+<th>Ideal element</th>
+<th>Energy behavior</th>
+<th>Current relative to voltage</th>
+<th style="text-align: right;">Phase angle <span class="arithmatex">\(\phi\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Resistor</td>
+<td>Converts energy to a nonrecoverable form</td>
+<td>In phase</td>
+<td style="text-align: right;"><span class="arithmatex">\(0^\circ\)</span></td>
+</tr>
+<tr>
+<td>Inductor</td>
+<td>Stores and returns magnetic-field energy</td>
+<td>Lags</td>
+<td style="text-align: right;"><span class="arithmatex">\(+90^\circ\)</span></td>
+</tr>
+<tr>
+<td>Capacitor</td>
+<td>Stores and returns electric-field energy</td>
+<td>Leads</td>
+<td style="text-align: right;"><span class="arithmatex">\(-90^\circ\)</span></td>
+</tr>
+</tbody>
+</table>
+<h2 id="reactance">Reactance<a class="headerlink" href="#reactance" title="Permanent link">&para;</a></h2>
+<p><strong>Reactance</strong> is opposition to AC caused by energy storage rather than energy dissipation. Like resistance, reactance is measured in ohms. Unlike an ideal resistance, an ideal reactance depends on frequency and shifts the phase between voltage and current.</p>
+<p>Inductive reactance is</p>
+<div class="arithmatex">\[
+X_L=2\pi fL
+\]</div>
+<p>As frequency increases, an inductor opposes current more strongly because its magnetic field must change more rapidly. For <span class="arithmatex">\(L=0.100\ \text{H}\)</span> at <span class="arithmatex">\(60.0\ \text{Hz}\)</span>,</p>
+<div class="arithmatex">\[
+X_L=2\pi(60.0\ \text{Hz})(0.100\ \text{H})=37.7\ \Omega
+\]</div>
+<p>Capacitive reactance is</p>
+<div class="arithmatex">\[
+X_C=\frac{1}{2\pi fC}
+\]</div>
+<p>As frequency increases, a capacitor opposes current less because it repeatedly charges and discharges over shorter intervals. For <span class="arithmatex">\(C=100\ \mu\text{F}\)</span> at <span class="arithmatex">\(60.0\ \text{Hz}\)</span>,</p>
+<div class="arithmatex">\[
+X_C=\frac{1}{2\pi(60.0\ \text{Hz})(100\times10^{-6}\ \text{F})}=26.5\ \Omega
+\]</div>
+<p>The opposite frequency trends are useful checks. If a calculated <span class="arithmatex">\(X_L\)</span> decreases when frequency rises, or a calculated <span class="arithmatex">\(X_C\)</span> increases, the formula was likely entered incorrectly.</p>
+<div class="admonition mascot-tip">
+<p class="admonition-title">Use the Frequency Trend as a Check</p>
+<p><img alt="Relay sharing a reactance tip" class="mascot-admonition-img" src="../../img/mascot/tip.png" />
+Remember “L rises, C falls”: inductive reactance rises with frequency, while capacitive reactance falls. Predict the direction before calculating so a reciprocal error cannot hide behind a plausible-looking number.</p>
+</div>
+<h2 id="impedance">Impedance<a class="headerlink" href="#impedance" title="Permanent link">&para;</a></h2>
+<p><strong>Impedance</strong> is the total opposition an AC circuit presents to current, combining resistance and reactance. Its symbol is <span class="arithmatex">\(Z\)</span>, and its unit is the ohm. Because resistance and reactance represent effects separated by <span class="arithmatex">\(90^\circ\)</span>, they cannot be added as ordinary scalar magnitudes. Complex notation preserves both magnitude and phase:</p>
+<div class="arithmatex">\[
+Z=R+jX
+\]</div>
+<p>where <span class="arithmatex">\(j=\sqrt{-1}\)</span> and the net reactance of a series RLC circuit is</p>
+<div class="arithmatex">\[
+X=X_L-X_C
+\]</div>
+<p>The sign of <span class="arithmatex">\(X\)</span> identifies the net load behavior. Positive <span class="arithmatex">\(X\)</span> is inductive, negative <span class="arithmatex">\(X\)</span> is capacitive, and <span class="arithmatex">\(X=0\)</span> is purely resistive at that operating frequency. Impedance magnitude and angle are</p>
+<div class="arithmatex">\[
+|Z|=\sqrt{R^2+X^2}
+\]</div>
+<div class="arithmatex">\[
+\phi=\tan^{-1}\left(\frac{X}{R}\right)
+\]</div>
+<p>For a series circuit, RMS current magnitude is</p>
+<div class="arithmatex">\[
+I=\frac{V}{|Z|}
+\]</div>
+<p>These equations turn the physical load behavior into a calculation chain: frequency determines reactance, reactance combines with resistance to form impedance, and impedance determines current magnitude and phase.</p>
+<h3 id="worked-example-series-rlc-impedance">Worked Example: Series RLC Impedance<a class="headerlink" href="#worked-example-series-rlc-impedance" title="Permanent link">&para;</a></h3>
+<p>At <span class="arithmatex">\(60.0\ \text{Hz}\)</span>, a series circuit has <span class="arithmatex">\(R=20.0\ \Omega\)</span>, <span class="arithmatex">\(L=0.100\ \text{H}\)</span>, and <span class="arithmatex">\(C=100\ \mu\text{F}\)</span>. The preceding calculations give <span class="arithmatex">\(X_L=37.7\ \Omega\)</span> and <span class="arithmatex">\(X_C=26.5\ \Omega\)</span>, so</p>
+<div class="arithmatex">\[
+X=37.7-26.5=11.2\ \Omega
+\]</div>
+<div class="arithmatex">\[
+Z=20.0+j11.2\ \Omega
+\]</div>
+<div class="arithmatex">\[
+|Z|=\sqrt{(20.0)^2+(11.2)^2}=22.9\ \Omega
+\]</div>
+<div class="arithmatex">\[
+\phi=\tan^{-1}\left(\frac{11.2}{20.0}\right)=29.2^\circ
+\]</div>
+<p>The positive angle identifies a net inductive circuit, so current lags voltage. With <span class="arithmatex">\(120\ \text{V RMS}\)</span>, current magnitude is</p>
+<div class="arithmatex">\[
+I=\frac{120\ \text{V}}{22.9\ \Omega}=5.24\ \text{A}
+\]</div>
+<p>The angle comes from the ratio of reactance to resistance, while the current magnitude comes from the full impedance magnitude. Dividing by resistance alone would overstate the current.</p>
+<div class="admonition mascot-warning">
+<p class="admonition-title">Do Not Add Ohms as Plain Numbers</p>
+<p><img alt="Relay giving an impedance warning" class="mascot-admonition-img" src="../../img/mascot/warning.png" />
+A common mistake is to write <span class="arithmatex">\(|Z|=R+X_L-X_C\)</span>, which ignores the right-angle relationship between resistance and reactance. First find net reactance, then combine it with resistance using <span class="arithmatex">\(|Z|=\sqrt{R^2+X^2}\)</span>.</p>
+</div>
+<p>Before the activity, note that <strong>net inductive</strong> means <span class="arithmatex">\(X_L&gt;X_C\)</span>, <strong>net capacitive</strong> means <span class="arithmatex">\(X_C&gt;X_L\)</span>, and <strong>resonant</strong> in this series model means <span class="arithmatex">\(X_L=X_C\)</span>, leaving <span class="arithmatex">\(Z=R\)</span>. In the activity, drag the sliders to see how resistance and reactance combine into impedance magnitude, phase angle, and leading or lagging current, then use <strong>Quiz me</strong> to test your own prediction.</p>
+<h4 id="diagram-ac-impedance-and-phase-explorer">Diagram: AC Impedance and Phase Explorer<a class="headerlink" href="#diagram-ac-impedance-and-phase-explorer" title="Permanent link">&para;</a></h4>
+<iframe src="../../sims/ac-impedance-phase-explorer/main.html" width="100%" height="647px" scrolling="no"></iframe>
+<p><a href="../../sims/ac-impedance-phase-explorer/main.html">Run AC Impedance and Phase Explorer Fullscreen</a>
+<a href="../../sims/ac-impedance-phase-explorer/main.html">Run AC Impedance and Phase Explorer Fullscreen</a></p>
+<details>
+<summary>AC Impedance and Phase Explorer</summary>
+<p>Type: microsim
+<strong>sim-id:</strong> ac-impedance-phase-explorer<br/>
+<strong>Library:</strong> p5.js<br/>
+<strong>Status:</strong> Built<br/>
+<strong>Template:</strong> https://github.com/dmccreary/microsims/tree/main/docs/sims/analog-circuit<br/>
+<strong>Bloom Level:</strong> Apply<br/>
+<strong>Bloom Verb:</strong> calculate<br/>
+<strong>Learning Objective:</strong> The learner will calculate impedance magnitude and phase angle for a series R, L, C circuit and classify current as leading, lagging, or in phase with voltage.</p>
+<p><strong>Prerequisites:</strong> resistance, inductive reactance, capacitive reactance, impedance, phase angle, net inductive, net capacitive, resonant, leading current, lagging current, and in-phase current, all defined in the preceding prose.</p>
+<p><strong>Evidence of Mastery:</strong> In quiz mode the learner submits <span class="arithmatex">\(|Z|\)</span>, <span class="arithmatex">\(\phi\)</span>, and the current timing for the slider setting they chose. Magnitude is correct within ±0.1 Ω, angle within ±0.1°, and timing must match the sign of net reactance, with at most two attempts per answer. The running score “Quiz: n of 3k correct” covers k quizzes. Mastery is every answer correct within two attempts across at least three quizzes that include one net-inductive, one net-capacitive, and one resonant setting. Freely adjusting the sliders is not evidence.</p>
+<p><strong>Misconceptions:</strong> (1) Resistance and reactance magnitudes add directly. (2) Capacitive and inductive reactance always reinforce each other. (3) Positive phase angle means current leads voltage. (4) Equal inductive and capacitive reactance makes total impedance zero even when resistance is present.</p>
+<p><strong>Instructional Rationale:</strong> Sliders let the learner see impedance as the hypotenuse of a right triangle whose vertical leg changes sign with net reactance, and see the same angle as a timing shift between two waveforms. The optional quiz keeps Apply-level calculation: the learner must combine the components, compute the angle, and interpret its sign before the results are revealed, for any values they choose.</p>
+<p><strong>Content:</strong> The ideal series AC model runs at a fixed 60 Hz. An impedance triangle is drawn with resistance <span class="arithmatex">\(R\)</span> as the horizontal leg, net reactance <span class="arithmatex">\(X=X_L-X_C\)</span> as the vertical leg (up for inductive, down for capacitive), impedance <span class="arithmatex">\(|Z|\)</span> as the hypotenuse, and the angle <span class="arithmatex">\(\phi\)</span>. The triangle auto-scales to fit. A readout lists <span class="arithmatex">\(X_L\)</span>, <span class="arithmatex">\(X_C\)</span>, <span class="arithmatex">\(X\)</span>, <span class="arithmatex">\(|Z|\)</span>, <span class="arithmatex">\(\phi\)</span>, RMS current <span class="arithmatex">\(I\)</span>, and whether the circuit is net inductive, capacitive, or resistive. Below the triangle, two cycles of voltage (blue) and current (red) are drawn at equal height, with a message such as “Current lags voltage by 29.2° (1.35 ms).” The activity labels all values “ideal series AC model.”</p>
+<p>Controls are always visible in the control region:</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Type</th>
+<th style="text-align: right;">Minimum</th>
+<th style="text-align: right;">Maximum</th>
+<th style="text-align: right;">Step</th>
+<th style="text-align: right;">Default</th>
+<th>Unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Resistance <span class="arithmatex">\(R\)</span></td>
+<td>p5.js slider</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">20</td>
+<td>Ω</td>
+</tr>
+<tr>
+<td>Inductive reactance <span class="arithmatex">\(X_L\)</span></td>
+<td>p5.js slider</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">0.1</td>
+<td style="text-align: right;">37.7</td>
+<td>Ω</td>
+</tr>
+<tr>
+<td>Capacitive reactance <span class="arithmatex">\(X_C\)</span></td>
+<td>p5.js slider</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">0.1</td>
+<td style="text-align: right;">26.5</td>
+<td>Ω</td>
+</tr>
+<tr>
+<td>RMS source voltage <span class="arithmatex">\(V\)</span></td>
+<td>p5.js slider</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">240</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">120</td>
+<td>V</td>
+</tr>
+<tr>
+<td>Example circuits</td>
+<td>p5.js select</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">“Example circuits…”</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Quiz me</td>
+<td>p5.js button</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>The Example circuits menu offers the chapter example (R 20, <span class="arithmatex">\(X_L\)</span> 37.7, <span class="arithmatex">\(X_C\)</span> 26.5), a net-capacitive circuit (20, 10, 25), a resonant circuit (20, 20, 20), and a resistive heater (24, 0, 0). Quiz mode replaces the waveform panel with two numeric inputs (<span class="arithmatex">\(|Z|\)</span> in Ω, <span class="arithmatex">\(\phi\)</span> in degrees), a timing select (Lagging, Leading, In phase), and a Check button; it hides the hypotenuse, angle, current, and waveforms, and locks the other controls. A Back to exploring button appears after a quiz is resolved.</p>
+<p><strong>Provenance:</strong> The default setting reproduces the worked example in “Impedance” (<span class="arithmatex">\(X_L=37.7\ \Omega\)</span>, <span class="arithmatex">\(X_C=26.5\ \Omega\)</span>, <span class="arithmatex">\(|Z|=22.9\ \Omega\)</span>, <span class="arithmatex">\(\phi=29.2^\circ\)</span>, <span class="arithmatex">\(I=5.24\ \text{A}\)</span> at 120 V). Other presets and slider ranges are illustrative and labeled “ideal series AC model.” The formulas come from this chapter. The linked Analog Circuit MicroSim is a code template only.</p>
+<p><strong>Rules:</strong> <span class="arithmatex">\(X=X_L-X_C\)</span>; <span class="arithmatex">\(|Z|=\sqrt{R^2+X^2}\)</span>; <span class="arithmatex">\(\phi=\operatorname{atan2}(X,R)\)</span> in degrees; <span class="arithmatex">\(I=V/|Z|\)</span>. If <span class="arithmatex">\(X&gt;0\)</span>, timing is Lagging; if <span class="arithmatex">\(X&lt;0\)</span>, Leading; if <span class="arithmatex">\(|X|&lt;0.05\ \Omega\)</span>, In phase. Because <span class="arithmatex">\(R\ge5\ \Omega\)</span>, <span class="arithmatex">\(|Z|\)</span> never reaches zero. Values are shown to 0.1 (current to 0.01 A). Quiz tolerances are ±0.1 Ω and ±0.1°.</p>
+<p><strong>Learner Activity:</strong></p>
+<ol>
+<li>The learner drags the sliders, or picks an example circuit, and watches the triangle, readouts, and waveforms update.</li>
+<li>The learner compares a net-inductive setting (current lags) with a net-capacitive setting (current leads) and finds the resonant setting where <span class="arithmatex">\(|Z|=R\)</span>.</li>
+<li>The learner presses Quiz me. Results are hidden and the controls lock.</li>
+<li>The learner enters <span class="arithmatex">\(|Z|\)</span>, <span class="arithmatex">\(\phi\)</span>, and the timing, then presses Check. Each answer is scored separately with up to two attempts.</li>
+<li>After all three answers are resolved, the results and waveforms are revealed. The learner presses Back to exploring, or moves a slider, to continue.</li>
+</ol>
+<p><strong>Feedback:</strong> In exploration, the message line states the sign rule: positive <span class="arithmatex">\(X\)</span> means current lags, negative means current leads. In quiz mode, correct feedback is “Correct: |Z| = <value> Ω,” “Correct: φ = <value>°,” or “Correct: Current is <timing>.” A first incorrect answer includes a hint (combine R and X as <span class="arithmatex">\(\sqrt{R^2+X^2}\)</span>, not <span class="arithmatex">\(R+X\)</span>; <span class="arithmatex">\(\phi=\operatorname{atan2}(X,R)\)</span>; the sign of <span class="arithmatex">\(X\)</span> sets the timing). After the second incorrect attempt, the correct value is shown and the answer counts as missed.</p>
+<p><strong>Starting State:</strong> The chapter example is loaded (<span class="arithmatex">\(R=20.0\ \Omega\)</span>, <span class="arithmatex">\(X_L=37.7\ \Omega\)</span>, <span class="arithmatex">\(X_C=26.5\ \Omega\)</span>, <span class="arithmatex">\(V=120\ \text{V}\)</span>), showing <span class="arithmatex">\(|Z|=22.9\ \Omega\)</span>, <span class="arithmatex">\(\phi=29.2^\circ\)</span>, <span class="arithmatex">\(I=5.24\ \text{A}\)</span>, and current lagging.</p>
+<p><strong>Chapter Anchors:</strong> The chapter's series RLC example gives <span class="arithmatex">\(X_L=37.7\ \Omega\)</span>, <span class="arithmatex">\(X_C=26.5\ \Omega\)</span>, net <span class="arithmatex">\(X=11.2\ \Omega\)</span>, <span class="arithmatex">\(|Z|=22.9\ \Omega\)</span>, <span class="arithmatex">\(\phi=29.2^\circ\)</span>, and <span class="arithmatex">\(I=5.24\ \text{A}\)</span> at <span class="arithmatex">\(120\ \text{V RMS}\)</span>.</p>
+</details>
+<h2 id="three-forms-of-ac-power">Three Forms of AC Power<a class="headerlink" href="#three-forms-of-ac-power" title="Permanent link">&para;</a></h2>
+<p>Instantaneous power is <span class="arithmatex">\(p(t)=v(t)i(t)\)</span>. When sinusoidal voltage and current are out of phase, part of that instantaneous power moves from the source to a load's field and later returns to the source. The average over a complete cycle separates useful net energy transfer from this back-and-forth exchange.</p>
+<p><strong>Real power</strong> <span class="arithmatex">\(P\)</span> is the average rate at which electrical energy is converted to useful work, heat, light, or other net output. For a single-phase sinusoidal circuit,</p>
+<div class="arithmatex">\[
+P=VI\cos\phi
+\]</div>
+<p>where <span class="arithmatex">\(V\)</span> and <span class="arithmatex">\(I\)</span> are RMS values. Real power is measured in watts (W) or kilowatts (kW). The factor <span class="arithmatex">\(\cos\phi\)</span> accounts for the portion of voltage-current product that produces net energy transfer.</p>
+<h3 id="worked-example-real-power">Worked Example: Real Power<a class="headerlink" href="#worked-example-real-power" title="Permanent link">&para;</a></h3>
+<p>A single-phase motor draws <span class="arithmatex">\(20.0\ \text{A}\)</span> from <span class="arithmatex">\(240\ \text{V}\)</span> at <span class="arithmatex">\(\phi=36.87^\circ\)</span> lagging. Because <span class="arithmatex">\(\cos36.87^\circ=0.800\)</span>,</p>
+<div class="arithmatex">\[
+P=(240\ \text{V})(20.0\ \text{A})(0.800)=3840\ \text{W}=3.84\ \text{kW}
+\]</div>
+<p>The product <span class="arithmatex">\(VI\)</span> is larger than real power because the current includes both an in-phase component and a reactive component.</p>
+<p><strong>Reactive power</strong> <span class="arithmatex">\(Q\)</span> measures the rate of energy exchange with electric and magnetic fields. It is measured in volt-amperes reactive (var) or kilovolt-amperes reactive (kvar):</p>
+<div class="arithmatex">\[
+Q=VI\sin\phi
+\]</div>
+<p>Under the sign convention used here, inductive loads have positive <span class="arithmatex">\(Q\)</span>, while capacitive loads have negative <span class="arithmatex">\(Q\)</span>. Reactive power does not represent net energy consumption over a complete cycle, but it still requires current and therefore affects conductors, transformers, generators, and voltage regulation.</p>
+<p>For the motor example, <span class="arithmatex">\(\sin36.87^\circ=0.600\)</span>, so</p>
+<div class="arithmatex">\[
+Q=(240\ \text{V})(20.0\ \text{A})(0.600)=2880\ \text{var}=2.88\ \text{kvar}
+\]</div>
+<p><strong>Apparent power</strong> <span class="arithmatex">\(S\)</span> is the product of RMS voltage and RMS current without the phase correction:</p>
+<div class="arithmatex">\[
+S=VI
+\]</div>
+<p>It is measured in volt-amperes (VA) or kilovolt-amperes (kVA). Apparent power represents the total electrical loading that source and distribution equipment must carry. For the same motor,</p>
+<div class="arithmatex">\[
+S=(240\ \text{V})(20.0\ \text{A})=4800\ \text{VA}=4.80\ \text{kVA}
+\]</div>
+<p>The three results are consistent: <span class="arithmatex">\(3.84\ \text{kW}\)</span>, <span class="arithmatex">\(2.88\ \text{kvar}\)</span>, and <span class="arithmatex">\(4.80\ \text{kVA}\)</span>.</p>
+<div class="admonition mascot-warning">
+<p class="admonition-title">Keep the Units Attached</p>
+<p><img alt="Relay giving an AC power warning" class="mascot-admonition-img" src="../../img/mascot/warning.png" />
+Watts, vars, and volt-amperes are not interchangeable labels for the same number. Keep kW, kvar, and kVA attached throughout the calculation so the physical role of each component remains visible.</p>
+</div>
+<h2 id="the-power-triangle">The Power Triangle<a class="headerlink" href="#the-power-triangle" title="Permanent link">&para;</a></h2>
+<p>The <strong>power triangle</strong> organizes real, reactive, and apparent power as perpendicular components. Real power forms one leg, reactive power forms the other, and apparent power is the hypotenuse. Their magnitudes satisfy</p>
+<div class="arithmatex">\[
+S^2=P^2+Q^2
+\]</div>
+<p>The same phase angle <span class="arithmatex">\(\phi\)</span> that describes voltage-current timing also appears between <span class="arithmatex">\(P\)</span> and <span class="arithmatex">\(S\)</span>:</p>
+<div class="arithmatex">\[
+\cos\phi=\frac{P}{S}
+\]</div>
+<div class="arithmatex">\[
+\tan\phi=\frac{Q}{P}
+\]</div>
+<p>For inductive loads, <span class="arithmatex">\(Q&gt;0\)</span> and <span class="arithmatex">\(\phi&gt;0\)</span>. For capacitive loads, <span class="arithmatex">\(Q&lt;0\)</span> and <span class="arithmatex">\(\phi&lt;0\)</span>. Apparent power magnitude <span class="arithmatex">\(S\)</span> remains nonnegative in both cases.</p>
+<h3 id="worked-example-reading-a-power-triangle">Worked Example: Reading a Power Triangle<a class="headerlink" href="#worked-example-reading-a-power-triangle" title="Permanent link">&para;</a></h3>
+<p>Suppose an inductive load consumes <span class="arithmatex">\(P=8.00\ \text{kW}\)</span> and exchanges <span class="arithmatex">\(Q=6.00\ \text{kvar}\)</span>. Apparent power is</p>
+<div class="arithmatex">\[
+S=\sqrt{(8.00\ \text{kW})^2+(6.00\ \text{kvar})^2}=10.0\ \text{kVA}
+\]</div>
+<p>The phase angle is</p>
+<div class="arithmatex">\[
+\phi=\tan^{-1}\left(\frac{6.00}{8.00}\right)=36.87^\circ
+\]</div>
+<p>If the reactive power were <span class="arithmatex">\(-6.00\ \text{kvar}\)</span> instead, <span class="arithmatex">\(S\)</span> would still be <span class="arithmatex">\(10.0\ \text{kVA}\)</span>, but <span class="arithmatex">\(\phi=-36.87^\circ\)</span> and the load would be net capacitive. The sign controls direction; the squared magnitude controls the hypotenuse.</p>
+<div class="admonition mascot-encourage">
+<p class="admonition-title">Separate Magnitude from Direction</p>
+<p><img alt="Relay offering encouragement" class="mascot-admonition-img" src="../../img/mascot/encouraging.png" />
+The power triangle often takes two passes because <span class="arithmatex">\(S\)</span> is a magnitude while <span class="arithmatex">\(Q\)</span> can be positive or negative. Calculate the triangle's size first, then use the sign of <span class="arithmatex">\(Q\)</span> to decide leading or lagging behavior.</p>
+</div>
+<h2 id="power-factor">Power Factor<a class="headerlink" href="#power-factor" title="Permanent link">&para;</a></h2>
+<p><strong>Power factor</strong> is the ratio of real power to apparent power:</p>
+<div class="arithmatex">\[
+\text{PF}=\frac{P}{S}
+\]</div>
+<p>For sinusoidal voltage and current with a single phase angle,</p>
+<div class="arithmatex">\[
+\text{PF}=\cos\phi
+\]</div>
+<p>Power factor is dimensionless and normally reported between 0 and 1, along with “leading” or “lagging” when the direction matters. The magnitude indicates how effectively apparent power is converted to real power. A value of 1.00 means <span class="arithmatex">\(P=S\)</span> and <span class="arithmatex">\(Q=0\)</span>. A value of 0.80 means 80 percent of the apparent-power magnitude appears as real power, not that the equipment is 80 percent energy efficient.</p>
+<p>For the <span class="arithmatex">\(8\)</span>-<span class="arithmatex">\(6\)</span>-<span class="arithmatex">\(10\)</span> triangle,</p>
+<div class="arithmatex">\[
+\text{PF}=\frac{8.00\ \text{kW}}{10.0\ \text{kVA}}=0.800
+\]</div>
+<p>A <strong>lagging power factor</strong> means current lags voltage and the net reactive power is inductive. Motors and transformers commonly operate at lagging power factor. A <strong>leading power factor</strong> means current leads voltage and the net reactive power is capacitive. Capacitor banks can move a facility from a strongly lagging condition toward unity; excessive capacitance can produce a leading condition.</p>
+<p>The words leading and lagging do not change the power-factor magnitude. Both <span class="arithmatex">\(+36.87^\circ\)</span> and <span class="arithmatex">\(-36.87^\circ\)</span> have <span class="arithmatex">\(|\cos\phi|=0.800\)</span>. The direction must come from the sign of phase angle, reactive power, or net reactance.</p>
+<p>The following table summarizes the sign relationships after they have been developed.</p>
+<table>
+<thead>
+<tr>
+<th>Net load</th>
+<th style="text-align: right;">Net reactance <span class="arithmatex">\(X\)</span></th>
+<th style="text-align: right;">Reactive power <span class="arithmatex">\(Q\)</span></th>
+<th>Current timing</th>
+<th>Power-factor description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Resistive</td>
+<td style="text-align: right;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: right;"><span class="arithmatex">\(0\)</span></td>
+<td>In phase</td>
+<td>Unity</td>
+</tr>
+<tr>
+<td>Inductive</td>
+<td style="text-align: right;">Positive</td>
+<td style="text-align: right;">Positive</td>
+<td>Current lags voltage</td>
+<td>Lagging</td>
+</tr>
+<tr>
+<td>Capacitive</td>
+<td style="text-align: right;">Negative</td>
+<td style="text-align: right;">Negative</td>
+<td>Current leads voltage</td>
+<td>Leading</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition mascot-thinking">
+<p class="admonition-title">One Angle Connects Two Models</p>
+<p><img alt="Relay thinking about impedance and power" class="mascot-admonition-img" src="../../img/mascot/thinking.png" />
+The impedance triangle and power triangle use the same phase angle: <span class="arithmatex">\(\tan\phi=X/R\)</span> and <span class="arithmatex">\(\tan\phi=Q/P\)</span>. That shared angle is the bridge from circuit properties to equipment loading.</p>
+</div>
+<p>Before the next activity, note that <strong>unity power factor</strong> means <span class="arithmatex">\(\text{PF}=1.00\)</span>, and <strong>power-factor direction</strong> means Leading, Lagging, or Unity. In the activity, drag the sliders to see how real and reactive power set apparent power, power factor, and direction, then use <strong>Quiz me</strong> to predict them before they are revealed.</p>
+<h4 id="diagram-ac-power-triangle-and-power-factor-calculator">Diagram: AC Power Triangle and Power Factor Calculator<a class="headerlink" href="#diagram-ac-power-triangle-and-power-factor-calculator" title="Permanent link">&para;</a></h4>
+<iframe src="../../sims/ac-power-triangle-calculator/main.html" width="100%" height="582px" scrolling="no"></iframe>
+<p><a href="../../sims/ac-power-triangle-calculator/main.html">Run AC Power Triangle and Power Factor Calculator Fullscreen</a>
+<a href="../../sims/ac-power-triangle-calculator/main.html">Run AC Power Triangle and Power Factor Calculator Fullscreen</a></p>
+<details>
+<summary>AC Power Triangle and Power Factor Calculator</summary>
+<p>Type: microsim
+<strong>sim-id:</strong> ac-power-triangle-calculator<br/>
+<strong>Library:</strong> p5.js<br/>
+<strong>Status:</strong> Built<br/>
+<strong>Template:</strong> https://github.com/dmccreary/circuits/tree/main/docs/sims/power-triangle<br/>
+<strong>Bloom Level:</strong> Apply<br/>
+<strong>Bloom Verb:</strong> calculate<br/>
+<strong>Learning Objective:</strong> The learner will calculate apparent power, power-factor magnitude, phase angle, and power-factor direction from real and reactive power for AC loads.</p>
+<p><strong>Prerequisites:</strong> real power, reactive power, apparent power, power triangle, power factor, phase angle, leading power factor, lagging power factor, and unity power factor, all defined in the preceding prose.</p>
+<p><strong>Evidence of Mastery:</strong> In quiz mode the learner submits <span class="arithmatex">\(S\)</span>, PF, <span class="arithmatex">\(\phi\)</span>, and Leading, Lagging, or Unity for the slider setting they chose. <span class="arithmatex">\(S\)</span> is correct within ±0.01 kVA, PF within ±0.001, angle within ±0.1°, and direction must match the sign of <span class="arithmatex">\(Q\)</span>, with at most two attempts per answer. The running score “Quiz: n of 4k correct” covers k quizzes. Mastery is every answer correct within two attempts across at least three quizzes that include one positive-<span class="arithmatex">\(Q\)</span>, one negative-<span class="arithmatex">\(Q\)</span>, and one zero-<span class="arithmatex">\(Q\)</span> setting. Freely adjusting the sliders is not evidence.</p>
+<p><strong>Misconceptions:</strong> (1) Reactive power is always positive. (2) kW, kvar, and kVA can be substituted for one another. (3) PF alone reveals leading or lagging direction. (4) A power factor of 0.80 is the same as 80 percent energy efficiency.</p>
+<p><strong>Instructional Rationale:</strong> Sliders let the learner watch the triangle's legs and hypotenuse change and see that positive and negative <span class="arithmatex">\(Q\)</span> give the same <span class="arithmatex">\(S\)</span> and PF but opposite direction. The share bar shows PF as the fraction of apparent power that is real power, which addresses the efficiency misconception. The optional quiz keeps Apply-level calculation by requiring a prediction before the results appear.</p>
+<p><strong>Content:</strong> A power triangle is drawn with real power <span class="arithmatex">\(P\)</span> as the horizontal leg, reactive power <span class="arithmatex">\(Q\)</span> as the vertical leg (up for positive, down for negative), apparent power <span class="arithmatex">\(S\)</span> as the hypotenuse, and the angle <span class="arithmatex">\(\phi\)</span>. The triangle auto-scales. A readout lists <span class="arithmatex">\(P\)</span>, <span class="arithmatex">\(Q\)</span>, <span class="arithmatex">\(S\)</span>, PF, <span class="arithmatex">\(\phi\)</span>, and direction. A bar shows the percentage of <span class="arithmatex">\(S\)</span> that is real power, with a note that PF alone never gives direction and that 0.8 PF is not 80 percent efficiency. The sign convention is <span class="arithmatex">\(Q&gt;0\)</span> for inductive loads, <span class="arithmatex">\(Q&lt;0\)</span> for capacitive loads, and <span class="arithmatex">\(Q=0\)</span> for unity power factor. The activity labels all values “illustrative AC load.”</p>
+<p>Controls are always visible in the control region:</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Type</th>
+<th style="text-align: right;">Minimum</th>
+<th style="text-align: right;">Maximum</th>
+<th style="text-align: right;">Step</th>
+<th style="text-align: right;">Default</th>
+<th>Unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Real power <span class="arithmatex">\(P\)</span></td>
+<td>p5.js slider</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">8</td>
+<td>kW</td>
+</tr>
+<tr>
+<td>Reactive power <span class="arithmatex">\(Q\)</span></td>
+<td>p5.js slider</td>
+<td style="text-align: right;">−15</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">6</td>
+<td>kvar</td>
+</tr>
+<tr>
+<td>Example loads</td>
+<td>p5.js select</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">“Example loads…”</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Quiz me</td>
+<td>p5.js button</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>The Example loads menu offers 8 kW with +6 kvar (the chapter example), 8 kW with −6 kvar, 12 kW with 0 kvar, and 15 kW with +8 kvar. Quiz mode replaces the share bar with numeric inputs for <span class="arithmatex">\(S\)</span> (kVA), PF, and <span class="arithmatex">\(\phi\)</span> (degrees), a direction select (Lagging, Leading, Unity), and a Check button; it hides <span class="arithmatex">\(S\)</span>, PF, <span class="arithmatex">\(\phi\)</span>, direction, and the hypotenuse, and locks the other controls. A Back to exploring button appears after a quiz is resolved.</p>
+<p><strong>Provenance:</strong> The default setting and the negative-<span class="arithmatex">\(Q\)</span> preset come from the worked example in “The Power Triangle.” The 12 kW unity load, the 15 kW motor (matching Review Problem 4), and the slider ranges are illustrative and labeled “illustrative AC load.” Equations and sign conventions come from this chapter. The linked Power Triangle Visualization is a code template only.</p>
+<p><strong>Rules:</strong> <span class="arithmatex">\(S=\sqrt{P^2+Q^2}\)</span>; <span class="arithmatex">\(\text{PF}=P/S\)</span>; <span class="arithmatex">\(\phi=\operatorname{atan2}(Q,P)\)</span> in degrees. If <span class="arithmatex">\(Q&gt;0\)</span>, direction is Lagging; if <span class="arithmatex">\(Q&lt;0\)</span>, Leading; if <span class="arithmatex">\(|Q|&lt;0.05\ \text{kvar}\)</span>, Unity. Because <span class="arithmatex">\(P\ge1\ \text{kW}\)</span>, <span class="arithmatex">\(S\)</span> never reaches zero. PF is displayed to three decimals, <span class="arithmatex">\(S\)</span> to two, and <span class="arithmatex">\(\phi\)</span> to one. Quiz tolerances are ±0.01 kVA, ±0.001 PF, and ±0.1°.</p>
+<p><strong>Learner Activity:</strong></p>
+<ol>
+<li>The learner drags the sliders, or picks an example load, and watches the triangle, readout, and share bar update.</li>
+<li>The learner compares +6 kvar with −6 kvar at the same <span class="arithmatex">\(P\)</span> and observes equal <span class="arithmatex">\(S\)</span> and PF but opposite angle and direction, then sets <span class="arithmatex">\(Q=0\)</span> to reach unity.</li>
+<li>The learner presses Quiz me. Results are hidden and the controls lock.</li>
+<li>The learner enters <span class="arithmatex">\(S\)</span>, PF, <span class="arithmatex">\(\phi\)</span>, and direction, then presses Check. Each answer is scored separately with up to two attempts.</li>
+<li>After all four answers are resolved, the results are revealed. The learner presses Back to exploring, or moves a slider, to continue.</li>
+</ol>
+<p><strong>Feedback:</strong> In exploration, the message line reminds the learner that <span class="arithmatex">\(Q&gt;0\)</span> is inductive and lagging, <span class="arithmatex">\(Q&lt;0\)</span> is capacitive and leading, and <span class="arithmatex">\(S\)</span> is always positive. In quiz mode, correct feedback is “Correct: S = <value> kVA,” “Correct: PF = <value>,” “Correct: φ = <value>°,” or “Correct: Direction: <direction>.” A first incorrect answer includes a hint (<span class="arithmatex">\(S=\sqrt{P^2+Q^2}\)</span>; <span class="arithmatex">\(\text{PF}=P/S\)</span>; <span class="arithmatex">\(\phi=\operatorname{atan2}(Q,P)\)</span>; the sign of <span class="arithmatex">\(Q\)</span> sets direction). After the second incorrect attempt, the correct value is shown and the answer counts as missed.</p>
+<p><strong>Starting State:</strong> The chapter example is loaded (<span class="arithmatex">\(P=8.0\ \text{kW}\)</span>, <span class="arithmatex">\(Q=+6.0\ \text{kvar}\)</span>), showing <span class="arithmatex">\(S=10.00\ \text{kVA}\)</span>, <span class="arithmatex">\(\text{PF}=0.800\)</span>, <span class="arithmatex">\(\phi=36.9^\circ\)</span>, and a Lagging direction.</p>
+<p><strong>Chapter Anchors:</strong> The chapter's power-triangle example gives <span class="arithmatex">\(P=8.00\ \text{kW}\)</span>, <span class="arithmatex">\(Q=\pm6.00\ \text{kvar}\)</span>, <span class="arithmatex">\(S=10.0\ \text{kVA}\)</span>, <span class="arithmatex">\(\text{PF}=0.800\)</span>, and <span class="arithmatex">\(\phi=\pm36.87^\circ\)</span>; it defines positive <span class="arithmatex">\(Q\)</span> as lagging and negative <span class="arithmatex">\(Q\)</span> as leading. Review Problem 4 (15.0 kW, +8.00 kvar) gives <span class="arithmatex">\(S=17.0\ \text{kVA}\)</span> and <span class="arithmatex">\(\text{PF}=0.882\)</span>.</p>
+</details>
+<h2 id="why-power-factor-matters-to-designers">Why Power Factor Matters to Designers<a class="headerlink" href="#why-power-factor-matters-to-designers" title="Permanent link">&para;</a></h2>
+<p>For a given single-phase real-power requirement and voltage,</p>
+<div class="arithmatex">\[
+I=\frac{P}{V\,\text{PF}}
+\]</div>
+<p>Lower power factor therefore requires more current to deliver the same real power. That additional current increases conductor loss, voltage drop, and the kVA loading of upstream equipment. Power factor does not directly tell energy efficiency, but poor power factor can make the delivery system operate less effectively.</p>
+<h3 id="worked-example-current-at-two-power-factors">Worked Example: Current at Two Power Factors<a class="headerlink" href="#worked-example-current-at-two-power-factors" title="Permanent link">&para;</a></h3>
+<p>A single-phase load requires <span class="arithmatex">\(10.0\ \text{kW}\)</span> at <span class="arithmatex">\(240\ \text{V}\)</span>. At <span class="arithmatex">\(\text{PF}=0.800\)</span> lagging,</p>
+<div class="arithmatex">\[
+I=\frac{10{,}000\ \text{W}}{(240\ \text{V})(0.800)}=52.1\ \text{A}
+\]</div>
+<p>At unity power factor,</p>
+<div class="arithmatex">\[
+I=\frac{10{,}000\ \text{W}}{(240\ \text{V})(1.00)}=41.7\ \text{A}
+\]</div>
+<p>The real-power output is unchanged, but the lower-power-factor case requires <span class="arithmatex">\(10.4\ \text{A}\)</span> more current. A designer must account for that current when evaluating conductors, transformers, switchgear, and utility demand requirements.</p>
+<p>Power-factor correction commonly adds capacitance near inductive loads so part of the inductive reactive demand is supplied locally. Correction should be based on measured or calculated operating conditions rather than a goal of “as much capacitance as possible.” Loads vary, and overcorrection can create a leading condition or interact poorly with system resonance and harmonics. Detailed capacitor sizing appears later in the book.</p>
+<div class="admonition mascot-tip">
+<p class="admonition-title">Ask Which Quantity Must Stay Fixed</p>
+<p><img alt="Relay sharing a power-factor tip" class="mascot-admonition-img" src="../../img/mascot/tip.png" />
+When comparing power-factor cases, state what is held constant—usually real power and voltage. That one sentence makes the current comparison unambiguous and prevents accidental comparison of different loads.</p>
+</div>
+<h2 id="integrated-ac-circuit-example">Integrated AC Circuit Example<a class="headerlink" href="#integrated-ac-circuit-example" title="Permanent link">&para;</a></h2>
+<p>Return to the series RLC example supplied by <span class="arithmatex">\(120\ \text{V RMS}\)</span>. It has <span class="arithmatex">\(|Z|=22.9\ \Omega\)</span>, <span class="arithmatex">\(I=5.24\ \text{A}\)</span>, and <span class="arithmatex">\(\phi=29.2^\circ\)</span> lagging. Apparent power is approximately</p>
+<div class="arithmatex">\[
+S=VI=(120)(5.24)=629\ \text{VA}
+\]</div>
+<p>Power factor is</p>
+<div class="arithmatex">\[
+\text{PF}=\cos29.2^\circ=0.873\ \text{lagging}
+\]</div>
+<p>Real and reactive power are then</p>
+<div class="arithmatex">\[
+P=S\cos\phi=(629)(0.873)=549\ \text{W}
+\]</div>
+<div class="arithmatex">\[
+Q=S\sin\phi=(629)\sin29.2^\circ=307\ \text{var}
+\]</div>
+<p>The same angle appears in every layer of the analysis. The impedance angle says current lags because the circuit is net inductive. The power triangle says reactive power is positive. The power factor reports how much of the apparent-power magnitude becomes real power. These are different views of one operating state.</p>
+<h2 id="key-takeaways">Key Takeaways<a class="headerlink" href="#key-takeaways" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Phase angle expresses the timing displacement between voltage and current at the same frequency.</li>
+<li>Resistance dissipates energy; ideal inductance and capacitance store and return field energy.</li>
+<li>Inductive reactance rises with frequency, while capacitive reactance falls with frequency.</li>
+<li>Impedance combines resistance and net reactance as <span class="arithmatex">\(Z=R+j(X_L-X_C)\)</span>.</li>
+<li>Net inductive loads draw lagging current; net capacitive loads draw leading current.</li>
+<li>Real power in watts produces net energy transfer, reactive power in vars describes field-energy exchange, and apparent power in VA describes total source and conductor loading.</li>
+<li>The power triangle satisfies <span class="arithmatex">\(S^2=P^2+Q^2\)</span>, and power factor is <span class="arithmatex">\(P/S=\cos\phi\)</span>.</li>
+<li>Lower power factor requires more current to deliver the same real power at the same voltage.</li>
+</ul>
+<h2 id="review-problems">Review Problems<a class="headerlink" href="#review-problems" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Calculate <span class="arithmatex">\(X_L\)</span> for <span class="arithmatex">\(L=80.0\ \text{mH}\)</span> at <span class="arithmatex">\(60.0\ \text{Hz}\)</span>.</li>
+<li>Calculate <span class="arithmatex">\(X_C\)</span> for <span class="arithmatex">\(C=150\ \mu\text{F}\)</span> at <span class="arithmatex">\(60.0\ \text{Hz}\)</span>.</li>
+<li>A series circuit has <span class="arithmatex">\(R=30.0\ \Omega\)</span>, <span class="arithmatex">\(X_L=40.0\ \Omega\)</span>, and <span class="arithmatex">\(X_C=0\)</span>. Calculate <span class="arithmatex">\(|Z|\)</span>, <span class="arithmatex">\(\phi\)</span>, and current from a <span class="arithmatex">\(120\ \text{V RMS}\)</span> source.</li>
+<li>A load has <span class="arithmatex">\(P=15.0\ \text{kW}\)</span> and <span class="arithmatex">\(Q=+8.00\ \text{kvar}\)</span>. Calculate <span class="arithmatex">\(S\)</span>, PF, phase angle, and power-factor direction.</li>
+<li>Explain why a capacitor can reduce current in a facility with a lagging inductive load even though the capacitor itself draws current.</li>
+</ol>
+<details class="question">
+<summary>Check your answers</summary>
+<ol>
+<li><span class="arithmatex">\(X_L=2\pi(60.0)(0.0800)=30.2\ \Omega\)</span>.</li>
+<li><span class="arithmatex">\(X_C=1/[2\pi(60.0)(150\times10^{-6})]=17.7\ \Omega\)</span>.</li>
+<li><span class="arithmatex">\(|Z|=\sqrt{30.0^2+40.0^2}=50.0\ \Omega\)</span>; <span class="arithmatex">\(\phi=\tan^{-1}(40.0/30.0)=53.13^\circ\)</span>; <span class="arithmatex">\(I=120/50.0=2.40\ \text{A}\)</span>, lagging.</li>
+<li><span class="arithmatex">\(S=\sqrt{15.0^2+8.00^2}=17.0\ \text{kVA}\)</span>; <span class="arithmatex">\(\text{PF}=15.0/17.0=0.882\)</span>; <span class="arithmatex">\(\phi=\tan^{-1}(8.00/15.0)=28.07^\circ\)</span>; lagging because <span class="arithmatex">\(Q&gt;0\)</span>.</li>
+<li>The capacitor supplies negative reactive power that offsets part of the load's positive inductive reactive power. With less net <span class="arithmatex">\(|Q|\)</span>, apparent power and source current fall for the same real power and voltage.</li>
+</ol>
+</details>
+<div class="admonition mascot-celebration">
+<p class="admonition-title">AC Power Relationships Connected</p>
+<p><img alt="Relay celebrating the completed chapter" class="mascot-admonition-img" src="../../img/mascot/celebration.png" />
+You can now move from R, L, and C through impedance and phase angle to kW, kvar, kVA, and power factor. That chain is the foundation for sizing AC equipment and diagnosing why current is higher than useful power alone would suggest.</p>
+</div>
 
 
 
 
 
 
+
+  
+  
 
 
 

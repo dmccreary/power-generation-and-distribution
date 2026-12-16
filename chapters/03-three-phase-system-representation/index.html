@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="An interactive intelligent textbook that follows electric power from generation through transmission and distribution to the building service entrance, written for electrical designers.">
+        <meta name="description" content="Single-phase and three-phase power, line and phase voltage, wye and delta connections, the four stages of the power system, per-unit quantities, and single-line diagrams.">
       
       
         <meta name="author" content="Polly Friendshuh with assistance from Dan McCreary">
@@ -26,7 +26,7 @@
     
     
       
-        <title>3. Three-Phase Systems and Power-System Representation - Power Generation and Distribution</title>
+        <title>Three-Phase Systems and Power-System Representation - Power Generation and Distribution</title>
       
     
     
@@ -117,7 +117,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              3. Three-Phase Systems and Power-System Representation
+              Three-Phase Systems and Power-System Representation
             
           </span>
         </div>
@@ -544,6 +544,282 @@
   <a href="#prerequisites" class="md-nav__link">
     <span class="md-ellipsis">
       Prerequisites
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#single-phase-and-three-phase-power" class="md-nav__link">
+    <span class="md-ellipsis">
+      Single-Phase and Three-Phase Power
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Single-Phase and Three-Phase Power">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#phase-sequence" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase Sequence
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#balanced-loads-and-the-sum-of-currents" class="md-nav__link">
+    <span class="md-ellipsis">
+      Balanced Loads and the Sum of Currents
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Balanced Loads and the Sum of Currents">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-three-phase-waveform-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Three-Phase Waveform Explorer
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#line-voltage-phase-voltage-and-the-two-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      Line Voltage, Phase Voltage, and the Two Connections
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Line Voltage, Phase Voltage, and the Two Connections">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#wye-connection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Wye Connection
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#neutral-conductor" class="md-nav__link">
+    <span class="md-ellipsis">
+      Neutral Conductor
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delta-connection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Delta Connection
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#three-phase-power" class="md-nav__link">
+    <span class="md-ellipsis">
+      Three-Phase Power
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-same-resistors-two-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Same Resistors, Two Connections
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-three-phase-motor-power" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Three-Phase Motor Power
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Worked Example: Three-Phase Motor Power">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-wye-delta-voltage-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Wye-Delta Voltage Explorer
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#unbalanced-loads" class="md-nav__link">
+    <span class="md-ellipsis">
+      Unbalanced Loads
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-neutral-current-from-unbalance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Neutral Current from Unbalance
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-power-system-and-its-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Power System and Its Components
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Power System and Its Components">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#generation-stage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Generation Stage
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#transmission-stage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Transmission Stage
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#distribution-stage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Distribution Stage
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#utilization-stage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Utilization Stage
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-current-at-three-voltage-levels" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Current at Three Voltage Levels
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-per-unit-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Per-Unit System
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#single-line-diagrams-and-one-line-symbols" class="md-nav__link">
+    <span class="md-ellipsis">
+      Single-Line Diagrams and One-Line Symbols
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Single-Line Diagrams and One-Line Symbols">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-reading-a-small-single-line-diagram" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Reading a Small Single-Line Diagram
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Worked Example: Reading a Small Single-Line Diagram">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-single-line-diagram-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Single-Line Diagram Explorer
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      Key Takeaways
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#review-problems" class="md-nav__link">
+    <span class="md-ellipsis">
+      Review Problems
     </span>
   </a>
   
@@ -996,6 +1272,38 @@
           
         
       
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
     
     
     
@@ -1121,6 +1429,282 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#single-phase-and-three-phase-power" class="md-nav__link">
+    <span class="md-ellipsis">
+      Single-Phase and Three-Phase Power
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Single-Phase and Three-Phase Power">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#phase-sequence" class="md-nav__link">
+    <span class="md-ellipsis">
+      Phase Sequence
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#balanced-loads-and-the-sum-of-currents" class="md-nav__link">
+    <span class="md-ellipsis">
+      Balanced Loads and the Sum of Currents
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Balanced Loads and the Sum of Currents">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-three-phase-waveform-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Three-Phase Waveform Explorer
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#line-voltage-phase-voltage-and-the-two-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      Line Voltage, Phase Voltage, and the Two Connections
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Line Voltage, Phase Voltage, and the Two Connections">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#wye-connection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Wye Connection
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#neutral-conductor" class="md-nav__link">
+    <span class="md-ellipsis">
+      Neutral Conductor
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delta-connection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Delta Connection
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#three-phase-power" class="md-nav__link">
+    <span class="md-ellipsis">
+      Three-Phase Power
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-same-resistors-two-connections" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Same Resistors, Two Connections
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-three-phase-motor-power" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Three-Phase Motor Power
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Worked Example: Three-Phase Motor Power">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-wye-delta-voltage-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Wye-Delta Voltage Explorer
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#unbalanced-loads" class="md-nav__link">
+    <span class="md-ellipsis">
+      Unbalanced Loads
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-neutral-current-from-unbalance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Neutral Current from Unbalance
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-power-system-and-its-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Power System and Its Components
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Power System and Its Components">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#generation-stage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Generation Stage
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#transmission-stage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Transmission Stage
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#distribution-stage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Distribution Stage
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#utilization-stage" class="md-nav__link">
+    <span class="md-ellipsis">
+      Utilization Stage
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-current-at-three-voltage-levels" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Current at Three Voltage Levels
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-per-unit-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Per-Unit System
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#single-line-diagrams-and-one-line-symbols" class="md-nav__link">
+    <span class="md-ellipsis">
+      Single-Line Diagrams and One-Line Symbols
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Single-Line Diagrams and One-Line Symbols">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#worked-example-reading-a-small-single-line-diagram" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Example: Reading a Small Single-Line Diagram
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Worked Example: Reading a Small Single-Line Diagram">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-single-line-diagram-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Single-Line Diagram Explorer
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      Key Takeaways
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#review-problems" class="md-nav__link">
+    <span class="md-ellipsis">
+      Review Problems
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1238,13 +1822,715 @@
 <li><a href="../02-ac-circuits-power-factor/">Chapter 2: AC Circuits and Power Factor</a></li>
 </ul>
 <hr />
-<p>TODO: Generate Chapter Content</p>
+<div class="admonition mascot-welcome">
+<p class="admonition-title">From One Circuit to a Whole System</p>
+<p><img alt="Relay waving welcome" class="mascot-admonition-img" src="../../img/mascot/welcome.png" />
+Chapters 1 and 2 followed one voltage and one current. A real power system carries three of each at once, at voltages that change by a factor of ten thousand between the generator and the outlet. By the end, you will be able to read a single-line diagram and explain what every line and symbol on it stands for; let's follow the flow!</p>
+</div>
+<p>Chapter 2 analyzed a single-phase circuit: one voltage, one current, and one phase angle between them. Utilities do not generate or move bulk power that way. They use three voltages of the same frequency, displaced in time, carried on three conductors. This chapter explains why, shows how line and phase quantities relate in the two basic three-phase connections, and then steps back to the whole system: its components, its four stages, and the drawing conventions designers use to describe it.</p>
+<p>The chapter has two halves. The first half builds the three-phase model, from single-phase power through wye and delta connections and unbalanced loads. The second half uses that model to describe the power system's stages, to normalize quantities with the per-unit system, and to read single-line diagrams.</p>
+<h2 id="single-phase-and-three-phase-power">Single-Phase and Three-Phase Power<a class="headerlink" href="#single-phase-and-three-phase-power" title="Permanent link">&para;</a></h2>
+<p><strong>Single-phase power</strong> uses one alternating voltage supplied through two conductors, a source conductor and a return. Homes and small commercial loads use it, typically at <span class="arithmatex">\(120\ \text{V}\)</span> and <span class="arithmatex">\(240\ \text{V}\)</span> in North America. Chapter 2 showed that real power in a single-phase circuit is <span class="arithmatex">\(P=VI\cos\phi\)</span>. The instantaneous power, however, is not constant. For a resistive load it rises to a peak and falls to zero twice per cycle, so it pulsates at twice the system frequency. A generator or motor driven by single-phase power must absorb that pulsation as vibration.</p>
+<p><strong>Three-phase power</strong> uses three alternating voltages of equal frequency, normally equal magnitude, each displaced from the next by <span class="arithmatex">\(120^\circ\)</span>, or one-third of a cycle. The three voltages are labeled phase A, phase B, and phase C. With phase A as the reference,</p>
+<div class="arithmatex">\[
+v_A(t)=V_{\text{peak}}\sin(\omega t)
+\]</div>
+<div class="arithmatex">\[
+v_B(t)=V_{\text{peak}}\sin(\omega t-120^\circ)
+\]</div>
+<div class="arithmatex">\[
+v_C(t)=V_{\text{peak}}\sin(\omega t-240^\circ)
+\]</div>
+<p>At <span class="arithmatex">\(60\ \text{Hz}\)</span>, one cycle lasts <span class="arithmatex">\(16.67\ \text{ms}\)</span>, so a <span class="arithmatex">\(120^\circ\)</span> displacement is <span class="arithmatex">\(5.56\ \text{ms}\)</span>. Phase B therefore reaches each of its peaks <span class="arithmatex">\(5.56\ \text{ms}\)</span> after phase A does, and phase C reaches its peaks another <span class="arithmatex">\(5.56\ \text{ms}\)</span> later.</p>
+<p>Two properties make this arrangement useful. First, when the three phases carry equal currents, their combined instantaneous power is constant rather than pulsating, so three-phase machines run with smoother torque. Second, the three voltages add to zero at every instant, which allows three conductors to do the work that three separate single-phase circuits would need six conductors to do. For the same real power, three-phase delivery needs less conductor material and smaller machines than single-phase delivery.</p>
+<p>The following comparison summarizes the two systems.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Single-phase</th>
+<th>Three-phase</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Voltages</td>
+<td>One</td>
+<td>Three, displaced <span class="arithmatex">\(120^\circ\)</span></td>
+</tr>
+<tr>
+<td>Instantaneous power (balanced)</td>
+<td>Pulsates at twice the frequency</td>
+<td>Constant</td>
+</tr>
+<tr>
+<td>Conductors for the circuit</td>
+<td>Two</td>
+<td>Three (or four with a neutral)</td>
+</tr>
+<tr>
+<td>Typical use</td>
+<td>Homes, small loads</td>
+<td>Utility transmission, large buildings, industrial motors</td>
+</tr>
+</tbody>
+</table>
+<h3 id="phase-sequence">Phase Sequence<a class="headerlink" href="#phase-sequence" title="Permanent link">&para;</a></h3>
+<p><strong>Phase sequence</strong> is the order in which the phase voltages reach their positive peaks. In the equations above the order is A, then B, then C, written ABC. Swapping any two phase conductors produces the opposite order, ACB. Both sequences have the same voltage magnitudes, but a three-phase induction motor rotates in the opposite direction when its supply sequence is reversed. A designer or installer therefore confirms sequence with a phase-rotation meter before connecting motors, and utilities keep sequence consistent where systems interconnect.</p>
+<h3 id="balanced-loads-and-the-sum-of-currents">Balanced Loads and the Sum of Currents<a class="headerlink" href="#balanced-loads-and-the-sum-of-currents" title="Permanent link">&para;</a></h3>
+<p>A <strong>balanced load</strong> presents the same impedance in each of the three phases. Under balanced, sinusoidal conditions the three currents have equal magnitude and are displaced by <span class="arithmatex">\(120^\circ\)</span>, exactly like the voltages, so they also sum to zero. Balance is the normal design intent: it makes the single-phase analysis of Chapter 2 sufficient, because analyzing one phase tells the whole story.</p>
+<p>Before the next activity, note that <strong>balanced</strong> here means equal amplitudes and <span class="arithmatex">\(120^\circ\)</span> spacing, and that <strong>unbalanced</strong> means any departure from that. The activity shows the three waveforms and their instantaneous sum.</p>
+<h4 id="diagram-three-phase-waveform-explorer">Diagram: Three-Phase Waveform Explorer<a class="headerlink" href="#diagram-three-phase-waveform-explorer" title="Permanent link">&para;</a></h4>
+<details>
+<summary>Three-Phase Waveform Explorer</summary>
+<p>Type: microsim
+<strong>sim-id:</strong> three-phase-waveform-explorer<br/>
+<strong>Library:</strong> p5.js<br/>
+<strong>Status:</strong> Specified<br/>
+<strong>Bloom Level:</strong> Analyze<br/>
+<strong>Bloom Verb:</strong> differentiate<br/>
+<strong>Learning Objective:</strong> The learner will differentiate balanced from unbalanced three-phase voltages and ABC from ACB phase sequence by examining three waveforms and their instantaneous sum.</p>
+<p><strong>Prerequisites:</strong> single-phase power, three-phase power, phase sequence, balanced load, unbalanced load, peak voltage, and the <span class="arithmatex">\(120^\circ\)</span> displacement, all defined in the preceding prose.</p>
+<p><strong>Evidence of Mastery:</strong> In quiz mode the learner names the phase sequence and states whether the set of voltages is Balanced or Unbalanced for each of six fixed cases. An answer is correct when it matches the Content table. Each answer allows two attempts. Mastery is at least 10 of 12 answers correct within two attempts. Moving sliders in exploration mode is not evidence.</p>
+<p><strong>Misconceptions:</strong> (1) Phases that are <span class="arithmatex">\(120^\circ\)</span> apart always sum to zero, regardless of amplitude. (2) Phase sequence changes the voltage magnitudes. (3) Three-phase voltages reach their peaks at the same time. (4) A larger amplitude in one phase simply makes the system stronger instead of unbalanced.</p>
+<p><strong>Instructional Rationale:</strong> Analyze-level work asks the learner to separate a pattern into its parts and compare them. Seeing the dashed sum line stay at zero for equal amplitudes and move away from zero when one amplitude changes lets the learner connect balance to a measurable consequence, and the quiz requires committing to a judgment before the labels return.</p>
+<p><strong>Content:</strong> Three sinusoidal voltage waveforms, <span class="arithmatex">\(v_A\)</span>, <span class="arithmatex">\(v_B\)</span>, and <span class="arithmatex">\(v_C\)</span>, are drawn for two cycles at 60 Hz (33.33 ms). A fourth dashed waveform shows <span class="arithmatex">\(v_A+v_B+v_C\)</span>. A readout lists the phase sequence, the time in milliseconds at which each phase first reaches its positive peak, and the peak of the sum. For ABC sequence with equal amplitudes, the first positive peaks occur at 4.17 ms (A), 9.72 ms (B), and 15.28 ms (C). For ACB sequence the B and C times swap. The model is labeled “ideal three-phase voltages.”</p>
+<p>The six quiz cases appear in this order:</p>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Sequence</th>
+<th style="text-align: right;"><span class="arithmatex">\(V_A\)</span></th>
+<th style="text-align: right;"><span class="arithmatex">\(V_B\)</span></th>
+<th style="text-align: right;"><span class="arithmatex">\(V_C\)</span></th>
+<th>Correct balance</th>
+<th style="text-align: right;">Peak of sum</th>
+<th>Why (shown as feedback)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>ABC</td>
+<td style="text-align: right;">170 V</td>
+<td style="text-align: right;">170 V</td>
+<td style="text-align: right;">170 V</td>
+<td>Balanced</td>
+<td style="text-align: right;">0 V</td>
+<td>Equal amplitudes spaced <span class="arithmatex">\(120^\circ\)</span> cancel at every instant; B peaks after A, then C.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>ACB</td>
+<td style="text-align: right;">170 V</td>
+<td style="text-align: right;">170 V</td>
+<td style="text-align: right;">170 V</td>
+<td>Balanced</td>
+<td style="text-align: right;">0 V</td>
+<td>The amplitudes are equal, so the sum is zero; C now peaks before B, so the sequence is ACB.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>ABC</td>
+<td style="text-align: right;">170 V</td>
+<td style="text-align: right;">170 V</td>
+<td style="text-align: right;">100 V</td>
+<td>Unbalanced</td>
+<td style="text-align: right;">70.0 V</td>
+<td>Phase C is smaller, so the three voltages no longer cancel.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>ACB</td>
+<td style="text-align: right;">120 V</td>
+<td style="text-align: right;">170 V</td>
+<td style="text-align: right;">170 V</td>
+<td>Unbalanced</td>
+<td style="text-align: right;">50.0 V</td>
+<td>Phase A is smaller, so the sum is not zero; C peaks before B.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>ABC</td>
+<td style="text-align: right;">140 V</td>
+<td style="text-align: right;">140 V</td>
+<td style="text-align: right;">140 V</td>
+<td>Balanced</td>
+<td style="text-align: right;">0 V</td>
+<td>A lower amplitude does not cause imbalance when all three match.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>ACB</td>
+<td style="text-align: right;">170 V</td>
+<td style="text-align: right;">100 V</td>
+<td style="text-align: right;">170 V</td>
+<td>Unbalanced</td>
+<td style="text-align: right;">70.0 V</td>
+<td>Phase B is smaller; C peaks before B, so the sequence is ACB.</td>
+</tr>
+</tbody>
+</table>
+<p>The adjustable quantities are:</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th style="text-align: right;">Minimum</th>
+<th style="text-align: right;">Maximum</th>
+<th style="text-align: right;">Step</th>
+<th style="text-align: right;">Default</th>
+<th>Unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phase A peak <span class="arithmatex">\(V_A\)</span></td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">170</td>
+<td>V</td>
+</tr>
+<tr>
+<td>Phase B peak <span class="arithmatex">\(V_B\)</span></td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">170</td>
+<td>V</td>
+</tr>
+<tr>
+<td>Phase C peak <span class="arithmatex">\(V_C\)</span></td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">170</td>
+<td>V</td>
+</tr>
+</tbody>
+</table>
+<p>A phase-sequence select offers ABC and ACB, with ABC as the default.</p>
+<p><strong>Provenance:</strong> The waveform equations and the <span class="arithmatex">\(120^\circ\)</span> and 5.56 ms values come from this chapter's section “Single-Phase and Three-Phase Power.” Case amplitudes and slider ranges are illustrative and labeled “ideal three-phase voltages.” The peak of the sum for unbalanced cases is the magnitude of the phasor sum of the three voltages.</p>
+<p><strong>Rules:</strong> For ABC, <span class="arithmatex">\(v_B\)</span> lags <span class="arithmatex">\(v_A\)</span> by <span class="arithmatex">\(120^\circ\)</span> and <span class="arithmatex">\(v_C\)</span> lags <span class="arithmatex">\(v_A\)</span> by <span class="arithmatex">\(240^\circ\)</span>. For ACB, <span class="arithmatex">\(v_C\)</span> lags <span class="arithmatex">\(v_A\)</span> by <span class="arithmatex">\(120^\circ\)</span> and <span class="arithmatex">\(v_B\)</span> lags <span class="arithmatex">\(v_A\)</span> by <span class="arithmatex">\(240^\circ\)</span>. The set is Balanced if and only if <span class="arithmatex">\(V_A=V_B=V_C\)</span>; otherwise it is Unbalanced. The peak of the sum equals the magnitude of <span class="arithmatex">\(V_A+V_B\angle-120^\circ+V_C\angle-240^\circ\)</span> for ABC, with the B and C angles swapped for ACB. Peaks are displayed to 0.1 V and times to 0.01 ms.</p>
+<p><strong>Learner Activity:</strong></p>
+<ol>
+<li>The learner sets all three sliders to the same value and watches the dashed sum stay on zero.</li>
+<li>The learner lowers one slider and watches the sum move away from zero.</li>
+<li>The learner switches between ABC and ACB and notices that the magnitudes stay the same while the order of the peaks changes.</li>
+<li>The learner presses Quiz me. The sequence label, balance label, and dashed sum are hidden, and the controls lock.</li>
+<li>For each of the six cases in order, the learner chooses the sequence and Balanced or Unbalanced and presses Check. A first miss allows one more attempt.</li>
+<li>After both answers are resolved, the labels and the sum return. The learner continues to the next case, and after case 6 returns to exploration.</li>
+</ol>
+<p><strong>Feedback:</strong> In exploration, a message states whether the current sliders are balanced and what the peak of the sum is. In quiz mode, correct feedback is “Correct: <answer>.” A first incorrect answer states which observation to check, either which phase peaks after A or whether the amplitudes match. After the second incorrect attempt, the correct answer and the case's reason are shown and the answer counts as missed. A score “Quiz: n of 12 correct” is shown.</p>
+<p><strong>Starting State:</strong> All three sliders are at 170 V with ABC sequence. The three waveforms are shown and the dashed sum lies on zero, with the message “Balanced: the three voltages sum to zero at every instant.”</p>
+<p><strong>Chapter Anchors:</strong> The chapter states that phase B reaches its peaks 5.56 ms after phase A at 60 Hz, that the three voltages sum to zero at every instant when balanced, and that swapping two conductors reverses the sequence.</p>
+</details>
+<h2 id="line-voltage-phase-voltage-and-the-two-connections">Line Voltage, Phase Voltage, and the Two Connections<a class="headerlink" href="#line-voltage-phase-voltage-and-the-two-connections" title="Permanent link">&para;</a></h2>
+<p>A three-phase source or load has two sets of terminals worth distinguishing. <strong>Phase voltage</strong> is the voltage across a single winding of a source or a single element of a load. <strong>Line voltage</strong> is the voltage between any two of the three line conductors. Which of the two equals the winding voltage depends on how the three windings are connected.</p>
+<h3 id="wye-connection">Wye Connection<a class="headerlink" href="#wye-connection" title="Permanent link">&para;</a></h3>
+<p>In a <strong>wye connection</strong>, one end of each of the three windings is tied to a common point, the neutral point, and the other ends connect to the three line conductors. The shape drawn this way resembles the letter Y. The voltage from any line conductor to the neutral point is a phase voltage. The voltage between two line conductors spans two windings that are <span class="arithmatex">\(120^\circ\)</span> apart, so the phasors subtract and their difference is larger than either one by a factor of <span class="arithmatex">\(\sqrt{3}\)</span>:</p>
+<div class="arithmatex">\[
+V_L=\sqrt{3}\,V_{\text{ph}}
+\qquad\text{and}\qquad
+I_L=I_{\text{ph}}
+\]</div>
+<p>In a wye connection the line current equals the phase current, because each line conductor is in series with one winding. The common North American low-voltage systems are wye systems. A <span class="arithmatex">\(480\text{Y}/277\ \text{V}\)</span> service has a line voltage of <span class="arithmatex">\(480\ \text{V}\)</span> and a phase voltage of <span class="arithmatex">\(480/\sqrt{3}=277\ \text{V}\)</span>. A <span class="arithmatex">\(208\text{Y}/120\ \text{V}\)</span> service has <span class="arithmatex">\(208/\sqrt{3}=120\ \text{V}\)</span> from each line conductor to neutral.</p>
+<h3 id="neutral-conductor">Neutral Conductor<a class="headerlink" href="#neutral-conductor" title="Permanent link">&para;</a></h3>
+<p>The <strong>neutral conductor</strong> connects the neutral point of a wye source to loads that need a line-to-neutral voltage, such as <span class="arithmatex">\(120\ \text{V}\)</span> receptacles or <span class="arithmatex">\(277\ \text{V}\)</span> lighting. It also provides a return path for any current that does not cancel among the three phases. In an ideal balanced circuit with sinusoidal currents the three phase currents sum to zero, so the neutral carries no current. In practice, imbalance and certain electronic loads cause neutral current, and designers must size and protect the neutral with that in mind.</p>
+<h3 id="delta-connection">Delta Connection<a class="headerlink" href="#delta-connection" title="Permanent link">&para;</a></h3>
+<p>In a <strong>delta connection</strong>, the three windings are connected end to end in a closed triangle, and each line conductor attaches at a corner where two windings meet. No neutral point exists. Each winding is connected directly between two line conductors, so</p>
+<div class="arithmatex">\[
+V_L=V_{\text{ph}}
+\qquad\text{and}\qquad
+I_L=\sqrt{3}\,I_{\text{ph}}
+\]</div>
+<p>The line current is larger than the phase current by <span class="arithmatex">\(\sqrt{3}\)</span>, because each line conductor carries the combination of two phase currents that are <span class="arithmatex">\(120^\circ\)</span> apart. Delta connections are common in motor windings and in the primary or secondary windings of some transformers.</p>
+<h3 id="three-phase-power">Three-Phase Power<a class="headerlink" href="#three-phase-power" title="Permanent link">&para;</a></h3>
+<p>For either connection, and for a balanced load, the total power depends only on line quantities:</p>
+<div class="arithmatex">\[
+S=\sqrt{3}\,V_L I_L
+\]</div>
+<div class="arithmatex">\[
+P=\sqrt{3}\,V_L I_L\cos\phi
+\qquad
+Q=\sqrt{3}\,V_L I_L\sin\phi
+\]</div>
+<p>Here <span class="arithmatex">\(\phi\)</span> is the angle between a phase voltage and the current in that same phase, the same angle used in Chapter 2.</p>
+<p>The following table summarizes the relationships for a balanced load.</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Wye</th>
+<th>Delta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Line voltage</td>
+<td><span class="arithmatex">\(\sqrt{3}\,V_{\text{ph}}\)</span></td>
+<td><span class="arithmatex">\(V_{\text{ph}}\)</span></td>
+</tr>
+<tr>
+<td>Line current</td>
+<td><span class="arithmatex">\(I_{\text{ph}}\)</span></td>
+<td><span class="arithmatex">\(\sqrt{3}\,I_{\text{ph}}\)</span></td>
+</tr>
+<tr>
+<td>Neutral point</td>
+<td>Available</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Typical low-voltage example</td>
+<td><span class="arithmatex">\(480\text{Y}/277\ \text{V}\)</span></td>
+<td><span class="arithmatex">\(480\ \text{V}\)</span> delta</td>
+</tr>
+</tbody>
+</table>
+<h3 id="worked-example-same-resistors-two-connections">Worked Example: Same Resistors, Two Connections<a class="headerlink" href="#worked-example-same-resistors-two-connections" title="Permanent link">&para;</a></h3>
+<p>Three identical <span class="arithmatex">\(24.0\ \Omega\)</span> resistors are connected to a balanced three-phase source with a line voltage of <span class="arithmatex">\(480\ \text{V}\)</span>. First connect them in delta. Each resistor sees the full line voltage, so</p>
+<div class="arithmatex">\[
+I_{\text{ph}}=\frac{480\ \text{V}}{24.0\ \Omega}=20.0\ \text{A}
+\qquad
+I_L=\sqrt{3}(20.0\ \text{A})=34.6\ \text{A}
+\]</div>
+<div class="arithmatex">\[
+P=3(480\ \text{V})(20.0\ \text{A})=28.8\ \text{kW}
+\]</div>
+<p>Now connect the same resistors in wye. Each resistor sees the phase voltage <span class="arithmatex">\(480/\sqrt{3}=277.1\ \text{V}\)</span>, so</p>
+<div class="arithmatex">\[
+I_{\text{ph}}=I_L=\frac{277.1\ \text{V}}{24.0\ \Omega}=11.55\ \text{A}
+\qquad
+P=3(277.1\ \text{V})(11.55\ \text{A})=9.60\ \text{kW}
+\]</div>
+<p>The same resistors on the same source draw three times as much power in delta as in wye. Connection is a design decision, not a drawing convention.</p>
+<h3 id="worked-example-three-phase-motor-power">Worked Example: Three-Phase Motor Power<a class="headerlink" href="#worked-example-three-phase-motor-power" title="Permanent link">&para;</a></h3>
+<p>A three-phase motor on a <span class="arithmatex">\(480\ \text{V}\)</span> line draws <span class="arithmatex">\(50.0\ \text{A}\)</span> per line at a power factor of <span class="arithmatex">\(0.850\)</span> lagging. Then</p>
+<div class="arithmatex">\[
+S=\sqrt{3}(480\ \text{V})(50.0\ \text{A})=41.6\ \text{kVA}
+\]</div>
+<div class="arithmatex">\[
+P=S\cos\phi=(41.6\ \text{kVA})(0.850)=35.3\ \text{kW}
+\]</div>
+<div class="arithmatex">\[
+Q=S\sin\phi=(41.6\ \text{kVA})(0.527)=21.9\ \text{kvar}
+\]</div>
+<p>Because the power factor is lagging, <span class="arithmatex">\(Q\)</span> is positive, matching the sign convention from Chapter 2.</p>
+<p>Before the next activity, note that the activity asks for the line quantities of a source with a given phase voltage and phase current in each connection. In wye the line voltage is the larger value; in delta the line current is the larger value.</p>
+<h4 id="diagram-wye-delta-voltage-explorer">Diagram: Wye-Delta Voltage Explorer<a class="headerlink" href="#diagram-wye-delta-voltage-explorer" title="Permanent link">&para;</a></h4>
+<details>
+<summary>Wye-Delta Voltage Explorer</summary>
+<p>Type: microsim
+<strong>sim-id:</strong> wye-delta-voltage-explorer<br/>
+<strong>Library:</strong> p5.js<br/>
+<strong>Status:</strong> Specified<br/>
+<strong>Bloom Level:</strong> Apply<br/>
+<strong>Bloom Verb:</strong> calculate<br/>
+<strong>Learning Objective:</strong> The learner will calculate line voltage, line current, and three-phase apparent power from phase voltage and phase current for a balanced wye or delta connection.</p>
+<p><strong>Prerequisites:</strong> line voltage, phase voltage, wye connection, delta connection, neutral conductor, balanced load, and three-phase apparent power, all defined in the preceding prose.</p>
+<p><strong>Evidence of Mastery:</strong> In quiz mode the learner submits the line voltage and line current for the connection, phase voltage, and phase current they selected. Line voltage is correct within ±1 V and line current within ±0.1 A, with at most two attempts per value. The running score “Quiz: n of 2k correct” covers k quizzes. Mastery is every value correct within two attempts across at least three quizzes that include one wye and one delta connection. Moving controls in exploration mode is not evidence.</p>
+<p><strong>Misconceptions:</strong> (1) Line voltage and phase voltage are always equal. (2) The factor <span class="arithmatex">\(\sqrt{3}\)</span> applies to voltage in both connections. (3) A delta connection has a neutral point. (4) Connecting the same loads in delta or wye draws the same power.</p>
+<p><strong>Instructional Rationale:</strong> Moving the connection select while holding the phase quantities fixed lets the learner see which line quantity gains the <span class="arithmatex">\(\sqrt{3}\)</span> factor, and the phasor drawing shows why. The optional quiz requires the learner to apply the relation before the line quantities are revealed.</p>
+<p><strong>Content:</strong> A phasor drawing shows the three phase voltages. For wye, the three phase-voltage phasors are drawn from a common neutral point <span class="arithmatex">\(120^\circ\)</span> apart, and one line voltage is drawn as the difference between two of them. For delta, the three winding voltages form a closed triangle whose sides are the line voltages. A readout lists the connection, <span class="arithmatex">\(V_{\text{ph}}\)</span>, <span class="arithmatex">\(I_{\text{ph}}\)</span>, <span class="arithmatex">\(V_L\)</span>, <span class="arithmatex">\(I_L\)</span>, and <span class="arithmatex">\(S\)</span>. The activity labels all values “balanced ideal load.”</p>
+<p>The adjustable quantities are:</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Type</th>
+<th style="text-align: right;">Minimum</th>
+<th style="text-align: right;">Maximum</th>
+<th style="text-align: right;">Step</th>
+<th style="text-align: right;">Default</th>
+<th>Unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phase voltage <span class="arithmatex">\(V_{\text{ph}}\)</span></td>
+<td>Slider</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">600</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">280</td>
+<td>V</td>
+</tr>
+<tr>
+<td>Phase current <span class="arithmatex">\(I_{\text{ph}}\)</span></td>
+<td>Slider</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">20</td>
+<td>A</td>
+</tr>
+<tr>
+<td>Connection</td>
+<td>Select</td>
+<td style="text-align: right;">Wye</td>
+<td style="text-align: right;">Delta</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">Wye</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Show neutral conductor</td>
+<td>Checkbox</td>
+<td style="text-align: right;">Cleared</td>
+<td style="text-align: right;">Checked</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">Checked</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>The Example systems select offers three presets: 277 V phase, wye (nominal <span class="arithmatex">\(480\text{Y}/277\ \text{V}\)</span>); 120 V phase, wye (nominal <span class="arithmatex">\(208\text{Y}/120\ \text{V}\)</span>); and 480 V phase, delta (a <span class="arithmatex">\(480\ \text{V}\)</span> delta). The neutral checkbox has an effect only in wye and is disabled in delta, where the tooltip states “A delta connection has no neutral point.”</p>
+<p><strong>Provenance:</strong> The relations, the 480Y/277 V and 208Y/120 V services, and the delta-versus-wye resistor example come from this chapter's sections “Line Voltage, Phase Voltage, and the Two Connections.” Slider ranges are illustrative.</p>
+<p><strong>Rules:</strong> For wye, <span class="arithmatex">\(V_L=\sqrt{3}\,V_{\text{ph}}\)</span> and <span class="arithmatex">\(I_L=I_{\text{ph}}\)</span>. For delta, <span class="arithmatex">\(V_L=V_{\text{ph}}\)</span> and <span class="arithmatex">\(I_L=\sqrt{3}\,I_{\text{ph}}\)</span>. For both, <span class="arithmatex">\(S=\sqrt{3}\,V_L I_L\)</span>. Voltages are displayed to 1 V, currents to 0.1 A, and <span class="arithmatex">\(S\)</span> to 0.1 kVA. Quiz tolerances are ±1 V and ±0.1 A.</p>
+<p><strong>Learner Activity:</strong></p>
+<ol>
+<li>The learner switches the connection between wye and delta with the phase quantities fixed and watches the line quantities change.</li>
+<li>The learner picks each example system and compares the resulting line voltage with the nominal service name.</li>
+<li>The learner presses Quiz me. Line voltage, line current, and <span class="arithmatex">\(S\)</span> are hidden and the controls lock.</li>
+<li>The learner enters line voltage and line current and presses Check. Each value is scored separately with up to two attempts.</li>
+<li>After both values are resolved, the results are revealed and the learner presses Back to exploring, or moves a control, to continue.</li>
+</ol>
+<p><strong>Feedback:</strong> In exploration, a message states which line quantity carries the <span class="arithmatex">\(\sqrt{3}\)</span> factor for the selected connection. In quiz mode, correct feedback is “Correct: V_L = <value> V” or “Correct: I_L = <value> A.” A first incorrect answer includes a hint: wye multiplies voltage by <span class="arithmatex">\(\sqrt{3}\)</span>, delta multiplies current by <span class="arithmatex">\(\sqrt{3}\)</span>. After the second incorrect attempt, the correct value is shown and the answer counts as missed.</p>
+<p><strong>Starting State:</strong> The connection is wye with <span class="arithmatex">\(V_{\text{ph}}=280\ \text{V}\)</span> and <span class="arithmatex">\(I_{\text{ph}}=20\ \text{A}\)</span>, showing <span class="arithmatex">\(V_L=485\ \text{V}\)</span>, <span class="arithmatex">\(I_L=20.0\ \text{A}\)</span>, and <span class="arithmatex">\(S=16.8\ \text{kVA}\)</span>, with the neutral drawn.</p>
+<p><strong>Chapter Anchors:</strong> The chapter states <span class="arithmatex">\(V_L=\sqrt{3}V_{\text{ph}}\)</span> for wye, <span class="arithmatex">\(I_L=\sqrt{3}I_{\text{ph}}\)</span> for delta, <span class="arithmatex">\(480/\sqrt{3}=277\ \text{V}\)</span>, <span class="arithmatex">\(208/\sqrt{3}=120\ \text{V}\)</span>, and that the same three <span class="arithmatex">\(24.0\ \Omega\)</span> resistors draw <span class="arithmatex">\(28.8\ \text{kW}\)</span> in delta and <span class="arithmatex">\(9.60\ \text{kW}\)</span> in wye at <span class="arithmatex">\(480\ \text{V}\)</span>.</p>
+</details>
+<div class="admonition mascot-warning">
+<p class="admonition-title">Check Which Quantity Gets the Square Root of Three</p>
+<p><img alt="Relay giving a connection warning" class="mascot-admonition-img" src="../../img/mascot/warning.png" />
+The factor <span class="arithmatex">\(\sqrt{3}\)</span> multiplies voltage in a wye connection and current in a delta connection, never both at once. Before using it, say aloud which connection you are in and which quantity you are converting.</p>
+</div>
+<h3 id="unbalanced-loads">Unbalanced Loads<a class="headerlink" href="#unbalanced-loads" title="Permanent link">&para;</a></h3>
+<p>An <strong>unbalanced load</strong> has unequal impedances in the three phases, or unequal phase currents for any other reason, such as single-phase loads unevenly spread across the phases. The three line currents then no longer sum to zero. In a wye system with a neutral conductor, the difference flows in the neutral:</p>
+<div class="arithmatex">\[
+\mathbf{I}_N=\mathbf{I}_A+\mathbf{I}_B+\mathbf{I}_C
+\]</div>
+<p>where the bold symbols are phasors that must be added with their angles, not as plain magnitudes.</p>
+<h3 id="worked-example-neutral-current-from-unbalance">Worked Example: Neutral Current from Unbalance<a class="headerlink" href="#worked-example-neutral-current-from-unbalance" title="Permanent link">&para;</a></h3>
+<p>Phase currents on a wye system are <span class="arithmatex">\(\mathbf{I}_A=100\ \text{A}\angle0^\circ\)</span>, <span class="arithmatex">\(\mathbf{I}_B=80\ \text{A}\angle-120^\circ\)</span>, and <span class="arithmatex">\(\mathbf{I}_C=60\ \text{A}\angle120^\circ\)</span>. In rectangular form,</p>
+<div class="arithmatex">\[
+\mathbf{I}_A=100+j0,\qquad
+\mathbf{I}_B=-40-j69.3,\qquad
+\mathbf{I}_C=-30+j52.0\ \text{A}
+\]</div>
+<p>The sum is</p>
+<div class="arithmatex">\[
+\mathbf{I}_N=30.0-j17.3\ \text{A},
+\qquad
+|\mathbf{I}_N|=\sqrt{30.0^2+17.3^2}=34.6\ \text{A}
+\]</div>
+<p>Even though no single phase carries more than <span class="arithmatex">\(100\ \text{A}\)</span>, the neutral carries <span class="arithmatex">\(34.6\ \text{A}\)</span>. If the three currents had all been <span class="arithmatex">\(100\ \text{A}\)</span> at <span class="arithmatex">\(120^\circ\)</span> spacing, the neutral current would have been zero.</p>
+<h2 id="the-power-system-and-its-components">The Power System and Its Components<a class="headerlink" href="#the-power-system-and-its-components" title="Permanent link">&para;</a></h2>
+<p>The three-phase model is the language the rest of the power system speaks. Chapter 1 introduced the four stages of the system. This section names the physical <strong>power system components</strong> that make those stages work and gives each stage the voltage levels a designer will meet.</p>
+<p>Power system components are the physical devices connected into the path from source to load. They fall into a small number of classes:</p>
+<ul>
+<li><strong>Sources</strong> convert another form of energy into electrical energy, such as turbine-generators and photovoltaic arrays.</li>
+<li><strong>Transformers</strong> change voltage level between stages.</li>
+<li><strong>Lines and cables</strong> carry current between locations, as overhead conductors or underground and insulated cables.</li>
+<li><strong>Switching and protective devices</strong> open and close circuits and clear faults, such as circuit breakers, disconnect switches, and fuses.</li>
+<li><strong>Buses</strong> are common conductors where several circuits connect, and are usually located inside substations, switchgear, or panels.</li>
+<li><strong>Loads</strong> convert electrical energy into useful work, heat, light, or other output.</li>
+</ul>
+<p>The following table maps these classes onto the four stages and gives the typical nominal voltages used in North America. Voltages are representative, not universal, and each utility sets its own standard levels.</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Main components</th>
+<th>Typical nominal voltages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Generation</td>
+<td>Generators, generator breakers, step-up transformers</td>
+<td>About 11 kV to 25 kV at the generator; stepped up for transmission</td>
+</tr>
+<tr>
+<td>Transmission</td>
+<td>High-voltage lines, switching stations, transmission substations</td>
+<td>115 kV to 765 kV (69 kV and 34.5 kV are often called subtransmission)</td>
+</tr>
+<tr>
+<td>Distribution</td>
+<td>Substation step-down transformers, primary feeders, distribution transformers, secondary conductors</td>
+<td>Primary 4 kV to 35 kV (12.47 kV is common); secondary 120/240 V, 208Y/120 V, 480Y/277 V</td>
+</tr>
+<tr>
+<td>Utilization</td>
+<td>Motors, lighting, heating, electronic equipment, building panels</td>
+<td>120 V to 480 V in buildings, higher for large motors</td>
+</tr>
+</tbody>
+</table>
+<h3 id="generation-stage">Generation Stage<a class="headerlink" href="#generation-stage" title="Permanent link">&para;</a></h3>
+<p>The <strong>generation stage</strong> converts primary energy into three-phase electrical output. A synchronous generator produces three voltages <span class="arithmatex">\(120^\circ\)</span> apart, because its three stator windings are physically spaced around the machine. Generator terminal voltage is limited by insulation in the stator slots, so it is typically only about <span class="arithmatex">\(11\ \text{kV}\)</span> to <span class="arithmatex">\(25\ \text{kV}\)</span>. A generator breaker connects the machine to the system, and a step-up transformer raises its voltage to the transmission level. Chapters 7 through 10 treat the machines and energy sources in detail.</p>
+<h3 id="transmission-stage">Transmission Stage<a class="headerlink" href="#transmission-stage" title="Permanent link">&para;</a></h3>
+<p>The <strong>transmission stage</strong> moves large amounts of power over long distances at high voltage. For a given power, a higher line voltage means a lower line current, and conductor heating falls with the square of current. The worked example below shows how large that effect is.</p>
+<h3 id="distribution-stage">Distribution Stage<a class="headerlink" href="#distribution-stage" title="Permanent link">&para;</a></h3>
+<p>The <strong>distribution stage</strong> delivers power from substations to customers. A substation transformer steps transmission or subtransmission voltage down to a primary distribution voltage, commonly <span class="arithmatex">\(12.47\ \text{kV}\)</span>. Primary feeders carry that voltage along streets and into campuses, where distribution transformers step it down again to the service voltages customers use. Chapter 16 develops feeders and equipment in detail.</p>
+<h3 id="utilization-stage">Utilization Stage<a class="headerlink" href="#utilization-stage" title="Permanent link">&para;</a></h3>
+<p>The <strong>utilization stage</strong> is where customer equipment converts electrical energy into useful output. For the electrical designer this is the stage under design, and every earlier stage appears to the design as a service of a stated voltage, available fault current, and reliability. Motors and large three-phase equipment connect line-to-line, while lighting and receptacle circuits connect line-to-neutral in a wye service.</p>
+<h3 id="worked-example-current-at-three-voltage-levels">Worked Example: Current at Three Voltage Levels<a class="headerlink" href="#worked-example-current-at-three-voltage-levels" title="Permanent link">&para;</a></h3>
+<p>A balanced three-phase load of <span class="arithmatex">\(10.0\ \text{MVA}\)</span> is served at three different voltages. Rearranging <span class="arithmatex">\(S=\sqrt{3}V_LI_L\)</span>, the line current is</p>
+<div class="arithmatex">\[
+I_L=\frac{S}{\sqrt{3}\,V_L}
+\]</div>
+<p>At a transmission-level <span class="arithmatex">\(115\ \text{kV}\)</span>:</p>
+<div class="arithmatex">\[
+I_L=\frac{10.0\times10^{6}\ \text{VA}}{\sqrt{3}(115\times10^{3}\ \text{V})}=50.2\ \text{A}
+\]</div>
+<p>At a distribution primary of <span class="arithmatex">\(12.47\ \text{kV}\)</span>:</p>
+<div class="arithmatex">\[
+I_L=\frac{10.0\times10^{6}}{\sqrt{3}(12{,}470)}=463\ \text{A}
+\]</div>
+<p>At a utilization voltage of <span class="arithmatex">\(480\ \text{V}\)</span>:</p>
+<div class="arithmatex">\[
+I_L=\frac{10.0\times10^{6}}{\sqrt{3}(480)}=12{,}030\ \text{A}
+\]</div>
+<p>The same <span class="arithmatex">\(10.0\ \text{MVA}\)</span> needs about 240 times more current at <span class="arithmatex">\(480\ \text{V}\)</span> than at <span class="arithmatex">\(115\ \text{kV}\)</span>. That is why power travels at high voltage and is lowered only near the customer, and why large buildings are served at the highest voltage practical.</p>
+<div class="admonition mascot-thinking">
+<p class="admonition-title">Voltage Levels Are a Trade</p>
+<p><img alt="Relay thinking about voltage levels" class="mascot-admonition-img" src="../../img/mascot/thinking.png" />
+High voltage lowers current but demands more insulation and clearance. Low voltage is safer near people but needs far more current for the same power. Every transformer on the path is a place where that trade is made.</p>
+</div>
+<h2 id="the-per-unit-system">The Per-Unit System<a class="headerlink" href="#the-per-unit-system" title="Permanent link">&para;</a></h2>
+<p>The <strong>per-unit system</strong> expresses each quantity as a fraction of a chosen base value:</p>
+<div class="arithmatex">\[
+\text{quantity}_{\text{pu}}=\frac{\text{actual quantity}}{\text{base quantity}}
+\]</div>
+<p>A system that passes through several transformers has several voltage levels, so the same quantity has different actual values in different places. Choosing base voltages that follow the transformer ratios makes per-unit values the same on either side of an ideal transformer, which simplifies comparing equipment.</p>
+<p>Two bases are chosen freely, the three-phase apparent power base <span class="arithmatex">\(S_{\text{base}}\)</span> and the line-to-line voltage base <span class="arithmatex">\(V_{\text{base}}\)</span>. The others follow:</p>
+<div class="arithmatex">\[
+I_{\text{base}}=\frac{S_{\text{base}}}{\sqrt{3}\,V_{\text{base}}}
+\qquad
+Z_{\text{base}}=\frac{V_{\text{base}}^{2}}{S_{\text{base}}}
+\]</div>
+<p>For example, with <span class="arithmatex">\(S_{\text{base}}=10.0\ \text{MVA}\)</span> and <span class="arithmatex">\(V_{\text{base}}=12.47\ \text{kV}\)</span>, <span class="arithmatex">\(I_{\text{base}}=463\ \text{A}\)</span> and <span class="arithmatex">\(Z_{\text{base}}=15.55\ \Omega\)</span>. A feeder carrying <span class="arithmatex">\(370\ \text{A}\)</span> is then at <span class="arithmatex">\(370/463=0.799\ \text{pu}\)</span>, a voltage of <span class="arithmatex">\(12.1\ \text{kV}\)</span> is <span class="arithmatex">\(0.970\ \text{pu}\)</span>, and a <span class="arithmatex">\(0.780\ \Omega\)</span> impedance is <span class="arithmatex">\(0.0502\ \text{pu}\)</span>. Per-unit values near <span class="arithmatex">\(1.0\)</span> indicate normal loading and voltage, so a quick scan shows what is unusual.</p>
+<h2 id="single-line-diagrams-and-one-line-symbols">Single-Line Diagrams and One-Line Symbols<a class="headerlink" href="#single-line-diagrams-and-one-line-symbols" title="Permanent link">&para;</a></h2>
+<p>A <strong>single-line diagram</strong>, also called a one-line diagram, represents a three-phase system with one line for all three phases. It shows how components connect, their ratings, and their voltage levels, without drawing every conductor. A designer, a utility planner, and a protection engineer can all read the same single-line diagram, each looking for different information. A balanced three-phase system can be analyzed from this view because, as the chapter showed, one phase tells the whole story.</p>
+<p><strong>One-line symbols</strong> are the standard shapes that stand for components on a single-line diagram. The following table lists the symbols used in this chapter. Symbol sets differ among standards, such as IEEE and IEC, and among utilities, so a diagram's own legend always governs.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Typical symbol</th>
+<th>What it represents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Generator</td>
+<td>Circle with the letter G</td>
+<td>A three-phase source</td>
+</tr>
+<tr>
+<td>Motor</td>
+<td>Circle with the letter M</td>
+<td>A three-phase motor load</td>
+</tr>
+<tr>
+<td>Transformer</td>
+<td>Two coupled circles or coils</td>
+<td>A change of voltage level</td>
+</tr>
+<tr>
+<td>Bus</td>
+<td>Thick straight line</td>
+<td>A common connection point for several circuits</td>
+</tr>
+<tr>
+<td>Circuit breaker</td>
+<td>Small box on the line</td>
+<td>A device that opens and closes under load and fault</td>
+</tr>
+<tr>
+<td>Transmission line or feeder</td>
+<td>Plain line</td>
+<td>A conductor path between components</td>
+</tr>
+<tr>
+<td>Load</td>
+<td>Arrow</td>
+<td>Power taken from the system</td>
+</tr>
+</tbody>
+</table>
+<h3 id="worked-example-reading-a-small-single-line-diagram">Worked Example: Reading a Small Single-Line Diagram<a class="headerlink" href="#worked-example-reading-a-small-single-line-diagram" title="Permanent link">&para;</a></h3>
+<p>Consider this path read from left to right: a generator <span class="arithmatex">\(G_1\)</span> at <span class="arithmatex">\(13.8\ \text{kV}\)</span>; a breaker <span class="arithmatex">\(CB_1\)</span>; a step-up transformer <span class="arithmatex">\(T_1\)</span> rated <span class="arithmatex">\(13.8/138\ \text{kV}\)</span>; a <span class="arithmatex">\(138\ \text{kV}\)</span> line; a step-down transformer <span class="arithmatex">\(T_2\)</span> rated <span class="arithmatex">\(138/12.47\ \text{kV}\)</span>; a distribution feeder at <span class="arithmatex">\(12.47\ \text{kV}\)</span>; a transformer <span class="arithmatex">\(T_3\)</span> rated <span class="arithmatex">\(12.47\ \text{kV}/480\text{Y}/277\ \text{V}\)</span>; and, at <span class="arithmatex">\(480\ \text{V}\)</span>, a motor <span class="arithmatex">\(M\)</span> and a lighting panel <span class="arithmatex">\(L_1\)</span>. Every transformer rating names two voltages, and the stage boundaries fall where the voltage changes: generation up to <span class="arithmatex">\(T_1\)</span>, transmission on the <span class="arithmatex">\(138\ \text{kV}\)</span> line, distribution from <span class="arithmatex">\(T_2\)</span> through <span class="arithmatex">\(T_3\)</span>, and utilization at the motor and the lighting load.</p>
+<p>Before the next activity, note that each symbol, the voltage at its location, and its stage are all defined above. The activity asks you to identify each component and its stage.</p>
+<h4 id="diagram-single-line-diagram-explorer">Diagram: Single-Line Diagram Explorer<a class="headerlink" href="#diagram-single-line-diagram-explorer" title="Permanent link">&para;</a></h4>
+<details>
+<summary>Single-Line Diagram Explorer</summary>
+<p>Type: microsim
+<strong>sim-id:</strong> single-line-diagram-explorer<br/>
+<strong>Library:</strong> p5.js<br/>
+<strong>Status:</strong> Specified<br/>
+<strong>Bloom Level:</strong> Understand<br/>
+<strong>Bloom Verb:</strong> interpret<br/>
+<strong>Learning Objective:</strong> The learner will interpret each symbol on a small single-line diagram by naming the component it represents and the power-system stage it belongs to.</p>
+<p><strong>Prerequisites:</strong> single-line diagram, one-line symbols, generation stage, transmission stage, distribution stage, utilization stage, and the voltage levels in the chapter's table, all defined in the preceding prose.</p>
+<p><strong>Evidence of Mastery:</strong> In quiz mode, a symbol is highlighted and the learner chooses its component name and its stage. An answer is correct when it matches the Content table. Each answer allows two attempts. Mastery is at least 16 of 18 answers correct within two attempts. Clicking symbols in exploration mode is not evidence.</p>
+<p><strong>Misconceptions:</strong> (1) A single line on the diagram means a single conductor. (2) Transformers belong to the transmission stage because they connect lines. (3) The stage is determined by the symbol's shape rather than its voltage and role. (4) Symbols are identical in every diagram regardless of the legend.</p>
+<p><strong>Instructional Rationale:</strong> Understand-level work asks the learner to explain what something means in context. Clicking a symbol to read what it represents and its stage links the shape to its role, and the quiz asks the learner to produce both before the explanation is shown.</p>
+<p><strong>Content:</strong> The diagram shows nine components in left-to-right order: generator <span class="arithmatex">\(G_1\)</span>, breaker <span class="arithmatex">\(CB_1\)</span>, step-up transformer <span class="arithmatex">\(T_1\)</span>, a transmission line, step-down transformer <span class="arithmatex">\(T_2\)</span>, a distribution feeder, distribution transformer <span class="arithmatex">\(T_3\)</span>, motor <span class="arithmatex">\(M\)</span>, and lighting load <span class="arithmatex">\(L_1\)</span>. A checkbox, Show stages, shades the diagram into the four stages. Clicking a component opens an information box with its name, symbol description, voltage, stage, and one-sentence role. The diagram is labeled “example one-line diagram; symbols follow this chapter's legend.”</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Component</th>
+<th>Symbol</th>
+<th>Voltage</th>
+<th>Stage</th>
+<th>Role (shown as the information-box text and as feedback)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Generator <span class="arithmatex">\(G_1\)</span></td>
+<td>Circle with G</td>
+<td>13.8 kV</td>
+<td>Generation</td>
+<td>Converts mechanical rotation into three-phase electrical output.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Generator breaker <span class="arithmatex">\(CB_1\)</span></td>
+<td>Small box</td>
+<td>13.8 kV</td>
+<td>Generation</td>
+<td>Connects the generator to the system and clears faults.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Step-up transformer <span class="arithmatex">\(T_1\)</span></td>
+<td>Two coupled circles</td>
+<td>13.8 kV to 138 kV</td>
+<td>Generation</td>
+<td>Raises voltage so power can travel long distances at lower current.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Transmission line</td>
+<td>Plain line</td>
+<td>138 kV</td>
+<td>Transmission</td>
+<td>Carries bulk power between locations at high voltage.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Step-down transformer <span class="arithmatex">\(T_2\)</span></td>
+<td>Two coupled circles</td>
+<td>138 kV to 12.47 kV</td>
+<td>Distribution</td>
+<td>Lowers voltage at the substation to a primary distribution level.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Distribution feeder</td>
+<td>Plain line</td>
+<td>12.47 kV</td>
+<td>Distribution</td>
+<td>Carries power from the substation toward customers.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Distribution transformer <span class="arithmatex">\(T_3\)</span></td>
+<td>Two coupled circles</td>
+<td>12.47 kV to 480Y/277 V</td>
+<td>Distribution</td>
+<td>Lowers voltage to the service level customers use.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Motor <span class="arithmatex">\(M\)</span></td>
+<td>Circle with M</td>
+<td>480 V</td>
+<td>Utilization</td>
+<td>Converts electrical energy into mechanical work.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Lighting load <span class="arithmatex">\(L_1\)</span></td>
+<td>Arrow</td>
+<td>277 V</td>
+<td>Utilization</td>
+<td>Converts electrical energy into light.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Provenance:</strong> Symbols, voltages, and stage assignments come from this chapter's sections “The Power System and Its Components” and “Single-Line Diagrams and One-Line Symbols.” The nine-component system is illustrative and labeled “example one-line diagram.”</p>
+<p><strong>Rules:</strong> Stage is assigned by the component's role and voltage as listed in the table: the generating-station step-up transformer belongs to Generation, and the substation step-down transformer belongs to Distribution. Quiz components are presented in table order. Each quiz item has two answers, the name from the nine listed names and the stage from the four stage names. The diagram uses one line for all three phases.</p>
+<p><strong>Learner Activity:</strong></p>
+<ol>
+<li>The learner clicks each component and reads its information box.</li>
+<li>The learner turns on Show stages and notices where the stage boundaries fall relative to the transformers.</li>
+<li>The learner presses Quiz me. Labels and information boxes are hidden, and the first component is highlighted.</li>
+<li>The learner chooses the component name and the stage and presses Check. Each answer allows two attempts.</li>
+<li>After both answers are resolved, the label returns and the next component is highlighted. After component 9, the quiz ends and exploration resumes.</li>
+</ol>
+<p><strong>Feedback:</strong> In exploration, the information box states the component's role. In quiz mode, correct feedback is “Correct: <answer>.” A first incorrect answer includes a hint such as “Look at the symbol shape” or “Check where the voltage changes.” After the second incorrect attempt, the correct answer and the role sentence are shown and the answer counts as missed. A score “Quiz: n of 18 correct” is shown.</p>
+<p><strong>Starting State:</strong> The diagram is shown with all nine symbols, no component selected, and the message “Click a symbol to see what it represents.”</p>
+<p><strong>Chapter Anchors:</strong> The chapter's worked example describes the same nine components with <span class="arithmatex">\(G_1\)</span> at 13.8 kV, <span class="arithmatex">\(T_1\)</span> at 13.8/138 kV, a 138 kV line, <span class="arithmatex">\(T_2\)</span> at 138/12.47 kV, a 12.47 kV feeder, <span class="arithmatex">\(T_3\)</span> at 12.47 kV/480Y/277 V, a motor, and a lighting panel, and it assigns the stage boundaries as stated.</p>
+</details>
+<div class="admonition mascot-tip">
+<p class="admonition-title">Read a One-Line From Source to Load</p>
+<p><img alt="Relay sharing a diagram-reading tip" class="mascot-admonition-img" src="../../img/mascot/tip.png" />
+Start at the source, follow the line, and note every voltage change. Each transformer rating tells you where one voltage level ends and the next begins, and the legend tells you what each symbol means.</p>
+</div>
+<h2 id="key-takeaways">Key Takeaways<a class="headerlink" href="#key-takeaways" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Single-phase power pulsates at twice the frequency; balanced three-phase power is constant and uses conductors efficiently.</li>
+<li>Three-phase voltages are <span class="arithmatex">\(120^\circ\)</span> apart; swapping two conductors reverses the phase sequence.</li>
+<li>In a wye connection <span class="arithmatex">\(V_L=\sqrt{3}V_{\text{ph}}\)</span> and <span class="arithmatex">\(I_L=I_{\text{ph}}\)</span>; in a delta connection <span class="arithmatex">\(V_L=V_{\text{ph}}\)</span> and <span class="arithmatex">\(I_L=\sqrt{3}I_{\text{ph}}\)</span>.</li>
+<li>A neutral conductor is available only in wye and carries the phasor sum of the phase currents.</li>
+<li>Three-phase power is <span class="arithmatex">\(S=\sqrt{3}V_LI_L\)</span> and <span class="arithmatex">\(P=\sqrt{3}V_LI_L\cos\phi\)</span>.</li>
+<li>The four stages differ in voltage; the same apparent power needs far less current at transmission voltage than at utilization voltage.</li>
+<li>Per-unit values divide actual quantities by base values so that normal operation sits near <span class="arithmatex">\(1.0\)</span>.</li>
+<li>A single-line diagram draws one line for three phases, and its legend governs the meaning of every symbol.</li>
+</ul>
+<h2 id="review-problems">Review Problems<a class="headerlink" href="#review-problems" title="Permanent link">&para;</a></h2>
+<ol>
+<li>A balanced wye system has a line voltage of <span class="arithmatex">\(208\ \text{V}\)</span>. Calculate the phase voltage.</li>
+<li>A balanced delta load draws a phase current of <span class="arithmatex">\(15.0\ \text{A}\)</span>. Calculate the line current.</li>
+<li>A three-phase load on a <span class="arithmatex">\(480\ \text{V}\)</span> line draws <span class="arithmatex">\(30.0\ \text{A}\)</span> at a power factor of <span class="arithmatex">\(0.900\)</span> lagging. Calculate <span class="arithmatex">\(S\)</span> and <span class="arithmatex">\(P\)</span>.</li>
+<li>Phase currents on a wye system are <span class="arithmatex">\(\mathbf{I}_A=50\ \text{A}\angle0^\circ\)</span>, <span class="arithmatex">\(\mathbf{I}_B=50\ \text{A}\angle-120^\circ\)</span>, and <span class="arithmatex">\(\mathbf{I}_C=50\ \text{A}\angle120^\circ\)</span>. What is the neutral current?</li>
+<li>Calculate the line current of a <span class="arithmatex">\(5.00\ \text{MVA}\)</span> balanced load at <span class="arithmatex">\(12.47\ \text{kV}\)</span>.</li>
+<li>Explain why a delta connection draws more power than a wye connection for identical resistors on the same source.</li>
+</ol>
+<details class="question">
+<summary>Check your answers</summary>
+<ol>
+<li><span class="arithmatex">\(V_{\text{ph}}=208/\sqrt{3}=120\ \text{V}\)</span>.</li>
+<li><span class="arithmatex">\(I_L=\sqrt{3}(15.0)=26.0\ \text{A}\)</span>.</li>
+<li><span class="arithmatex">\(S=\sqrt{3}(480)(30.0)=24.9\ \text{kVA}\)</span>; <span class="arithmatex">\(P=24.9(0.900)=22.4\ \text{kW}\)</span>.</li>
+<li>The currents are balanced, so <span class="arithmatex">\(\mathbf{I}_N=0\ \text{A}\)</span>.</li>
+<li><span class="arithmatex">\(I_L=5.00\times10^{6}/[\sqrt{3}(12{,}470)]=231\ \text{A}\)</span>.</li>
+<li>In delta each resistor sees the full line voltage; in wye each sees only <span class="arithmatex">\(1/\sqrt{3}\)</span> of it. Power goes as voltage squared across a resistor, so delta delivers three times the power.</li>
+</ol>
+</details>
+<div class="admonition mascot-celebration">
+<p class="admonition-title">Three Phases, One Picture</p>
+<p><img alt="Relay celebrating the completed chapter" class="mascot-admonition-img" src="../../img/mascot/celebration.png" />
+You can now move from one phase to three, convert between line and phase quantities, trace the stages of the power system, and read a single-line diagram. Next chapter, we look at how the whole grid is organized and operated.</p>
+</div>
 
 
 
 
 
 
+
+  
+  
 
 
 
